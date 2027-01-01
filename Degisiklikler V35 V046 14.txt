@@ -1,0 +1,85 @@
+DEGISIKLIK GUNLUGU (iberia1936 v0.35 -> v0.46.14)
+==================================================
+
+Cikti klasorunde v0.35 sonrasinda iki gelistirme dali yer almaktadir:
+1) Eski hoi4 hatti (v0.36 - v0.43 / v0.36.0_hoi4 - v0.38.3c_hoi4)
+2) Aktif Avrupa 1936 hatti (v0.46.1 - v0.46.14)
+
+Not: v0.36 - v0.38.2 arasindaki ara paketler arsivde mevcuttur; asagida yalnizca dogrudan dogrulanan kayitlar listelenmistir.
+
+--------------------------------------------------
+ESKI hoi4 HATTI (DOGRULANAN SON SURUMLER)
+--------------------------------------------------
+
+v0.38.3
+- Plan seridine 5. slot olarak Garnizon (gar_bar) eklendi: -5/-1/+1/+5, Tum ordu, Garnizon sil, Onayla, Iptal, esit dagitim, garrison_hold kilidi, kayit/yukleme ve harita rozetleri.
+- Bol 1/2 islemi tum orduyu bolmek yerine yalnizca secili birliklerin yarisini alacak sekilde duzeltildi.
+
+v0.38.3b
+- src/ui/ui.gd icinde _refresh_army_bar() -> _refresh_bar() cagri hatasi duzeltildi.
+
+v0.38.3c
+- src/sim/world.gd icinde u.move_prog -> u.progress alan adi hatasi duzeltildi.
+
+--------------------------------------------------
+AKTIF AVRUPA 1936 HATTI (v0.46.1 -> v0.46.14)
+--------------------------------------------------
+
+v0.46.1
+- Yakinlastirma katmanli ulke/eyalet/sehir etiketleri (src/view/overlay.gd) eklendi.
+- Yakindayken siyasi ulke renkleri korundu (src/view/map_view.gd).
+- Baslangic tarihi 1936-01-01 -> 1945-01-01 baris donemine alindi (balance.json, meta.json).
+
+v0.46.2
+- Avusturya (AUT) ve Cekoslovakya (CZE) bagimsiz 1936 durumuna donduruldu.
+- 9 Alman tumeni Viyana'dan Munih'e tasindi.
+
+v0.46.3
+- Macaristan (HUN), Romanya (ROU), CZE, AUT ve LIT (Memel dahil) 1936 sinirlari dogrulandi.
+- Ulkeler icin belirgin 1936 siyasi renk paleti eklendi.
+
+v0.46.4
+- Kusatma/pocket kontrolu has_real_combat() ile duzeltildi.
+- Baris donemi diplomasi motoru (diplo, world_tension, war_started, 12 aksiyon) ve diplomasi paneli eklendi.
+
+v0.46.5
+- Yuklenen wiki HTML'den 22 odak cikarilarak Turkiye (TUR) ulusal odak agaci eklendi.
+- Savas Sisi (Fog of War) ve baslangic Ulke Secici eklendi.
+
+v0.46.6
+- Bagimsiz (OUT) ulke illerinin blocked = true olmasi nedeniyle cikan "haritada toprak bulunamadi" hatasi giderildi.
+- POL/GBR/FRA/GER renk cakismasi ve baristaki ulkeye yurume engeli duzeltildi.
+
+v0.46.7
+- src/sim/defense.gd guncellenerek her ulkenin her komsu ulkeye (bagimsiz OUT/diplo komsular dahil) savunma hatti cizebilmesi saglandi.
+
+v0.46.8
+- Savas Genel Bakis ve Baris Konferansi panelleri eklendi (Eyalet Al, Kukla Yap, Hukumet Degistir, Ozgurlestir).
+- Godot 4.8 uyumsuz inline ';' lambda _set_peace_mode() ile degistirildi.
+
+v0.46.9
+- 621 eyaletin duz 3 olan altyapisi 1936 haritasina gore 1-5 araligina kalibre edildi (1: 75, 2: 162, 3: 207, 4: 135, 5: 42).
+- Turkiye sanayisi 36 sivil / 5 askeri fabrika ve 3.29 ortalama altyapiya dengelendi.
+
+v0.46.10
+- 149 sehrin Zafer Puanlari (VP) kalibre edildi (provinces.json).
+- Baskent degisimi, VP kaybiyla kapitulasyon (%75), savas skoru ve bir tarafin tum ulkeleri kapitule olunca otomatik Baris Konferansi tum ulkelere genisletildi.
+- Savas Genel Bakis paneline diger aktif savas ulkelerinin baskent/teslimiyet/VP/skor listesi eklendi.
+
+v0.46.11
+- Secilen her ulke icin ozel tumen adi, komutan listesi ve sol ustte prosedurel bayrak cizimi (TUR, ITA, HUN, ROU, POL, AUT, BUL, SOV, YUG, SPA ozel desen; digerleri ulke rengi) eklendi.
+- Savas ilani sonrasi hedef ulkenin illeri dusman tarafina alinip savunma ordusu otomatik olusturulmaya baslandi.
+
+v0.46.12
+- 15 benzersiz kilitli baslangic birligi ilinin blocked kilidi acildi (0 kilitli baslangic birligi kaldi).
+- Baris Konferansi'nda "Kukla Yap" (puppet) ve "Hukumet Degistir" (government) etkileri fiilen calisir hale getirildi.
+- Sabit "Muttefikler" ittifak adi ve fra_inf sablon zorunlulugu temizlendi.
+
+v0.46.13
+- Oyuncu birliklerine u.nation = tg atanmasindan kaynaklanan "TUR ordusu kendi komutanliginda" secim kilidi kaldirildi.
+- HISTORICAL_CAPITALS tablosu ile gercek baskent secimi (Ankara, Moskova, Roma vb.) yapildi.
+- Alt sol bilgi cubugundaki side_label() sabit "Muttefik" yerine ulke adini gosterecek sekilde duzeltildi.
+
+v0.46.14
+- src/sim/offense.gd icinde future_enemy() tum komsu bagimsiz (OUT/diplo) ulkeleri kapsayacak sekilde genisletildi.
+- Savas ilan etmeden once de komsu ulkelere Taarruz Hatti cizilebilmesi saglandi.
