@@ -1,0 +1,1763 @@
+{
+ "sides": {
+  "REP": {
+   "name": "Cumhuriyetçiler",
+   "color": [
+    0.84,
+    0.27,
+    0.27
+   ],
+   "capital": 175,
+   "equipment": 45,
+   "trainable": [
+    "milicia",
+    "brigada_mixta"
+   ]
+  },
+  "NAC": {
+   "name": "Milliyetçiler",
+   "color": [
+    0.22,
+    0.33,
+    0.74
+   ],
+   "capital": 91,
+   "equipment": 40,
+   "trainable": [
+    "falange",
+    "requete",
+    "regular"
+   ]
+  }
+ },
+ "generals": [
+  {
+   "id": 1,
+   "name": "José Miaja",
+   "side": "REP",
+   "atk": 2,
+   "df": 4
+  },
+  {
+   "id": 2,
+   "name": "Vicente Rojo",
+   "side": "REP",
+   "atk": 3,
+   "df": 3
+  },
+  {
+   "id": 3,
+   "name": "Sebastián Pozas",
+   "side": "REP",
+   "atk": 2,
+   "df": 3
+  },
+  {
+   "id": 4,
+   "name": "Asensio Torrado",
+   "side": "REP",
+   "atk": 2,
+   "df": 2
+  },
+  {
+   "id": 5,
+   "name": "Buenaventura Durruti",
+   "side": "REP",
+   "atk": 3,
+   "df": 1
+  },
+  {
+   "id": 6,
+   "name": "Francisco Llano",
+   "side": "REP",
+   "atk": 2,
+   "df": 2
+  },
+  {
+   "id": 11,
+   "name": "Francisco Franco",
+   "side": "NAC",
+   "atk": 4,
+   "df": 4
+  },
+  {
+   "id": 12,
+   "name": "Emilio Mola",
+   "side": "NAC",
+   "atk": 3,
+   "df": 3
+  },
+  {
+   "id": 13,
+   "name": "Queipo de Llano",
+   "side": "NAC",
+   "atk": 3,
+   "df": 2
+  },
+  {
+   "id": 14,
+   "name": "Miguel Cabanellas",
+   "side": "NAC",
+   "atk": 2,
+   "df": 3
+  },
+  {
+   "id": 15,
+   "name": "Juan Yagüe",
+   "side": "NAC",
+   "atk": 5,
+   "df": 2
+  },
+  {
+   "id": 16,
+   "name": "Antonio Aranda",
+   "side": "NAC",
+   "atk": 2,
+   "df": 4
+  },
+  {
+   "id": 17,
+   "name": "Varela",
+   "side": "NAC",
+   "atk": 4,
+   "df": 3
+  },
+  {
+   "id": 18,
+   "name": "Kindelán",
+   "side": "NAC",
+   "atk": 2,
+   "df": 2
+  }
+ ],
+ "armies": [
+  {
+   "key": "rep_centro",
+   "side": "REP",
+   "name": "Madrid Savunma Ordusu",
+   "general": 1
+  },
+  {
+   "key": "rep_cat",
+   "side": "REP",
+   "name": "Katalonya Kolonları",
+   "general": 5
+  },
+  {
+   "key": "rep_norte",
+   "side": "REP",
+   "name": "Kuzey Ordusu (Euzkadi)",
+   "general": 3
+  },
+  {
+   "key": "rep_asturias",
+   "side": "REP",
+   "name": "Asturias Cephesi",
+   "general": 6
+  },
+  {
+   "key": "rep_levante",
+   "side": "REP",
+   "name": "Levante Ordusu",
+   "general": 2
+  },
+  {
+   "key": "rep_sur",
+   "side": "REP",
+   "name": "Güney Ordusu",
+   "general": 4
+  },
+  {
+   "key": "nac_africa",
+   "side": "NAC",
+   "name": "Afrika Ordusu",
+   "general": 11
+  },
+  {
+   "key": "nac_norte",
+   "side": "NAC",
+   "name": "Kuzey Ordusu (Mola)",
+   "general": 12
+  },
+  {
+   "key": "nac_sur",
+   "side": "NAC",
+   "name": "Güney Ordusu (Queipo)",
+   "general": 13
+  },
+  {
+   "key": "nac_aragon",
+   "side": "NAC",
+   "name": "Aragón Ordusu",
+   "general": 14
+  },
+  {
+   "key": "nac_galicia",
+   "side": "NAC",
+   "name": "Galiçya Kuvveti",
+   "general": null
+  },
+  {
+   "key": "nac_oviedo",
+   "side": "NAC",
+   "name": "Oviedo Garnizonu",
+   "general": 16
+  },
+  {
+   "key": "nac_palma",
+   "side": "NAC",
+   "name": "Mallorca Kuvveti",
+   "general": null
+  },
+  {
+   "key": "nac_alcazar",
+   "side": "NAC",
+   "name": "Toledo Alcázarı",
+   "general": null
+  }
+ ],
+ "units": [
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 175,
+   "city": "Madrid",
+   "n": 4,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "guardia",
+   "prov": 175,
+   "city": "Madrid",
+   "n": 2,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "regular",
+   "prov": 175,
+   "city": "Madrid",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 161,
+   "city": "Guadalajara",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 181,
+   "city": "Cuenca",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 130,
+   "city": "Barcelona",
+   "n": 4,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "guardia",
+   "prov": 130,
+   "city": "Barcelona",
+   "n": 2,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 125,
+   "city": "Lleida",
+   "n": 2,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 140,
+   "city": "Tarragona",
+   "n": 1,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 108,
+   "city": "Girona",
+   "n": 1,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 38,
+   "city": "Bilbao",
+   "n": 3,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 41,
+   "city": "San Sebastián",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 37,
+   "city": "Santander",
+   "n": 2,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 30,
+   "city": "Gijón",
+   "n": 3,
+   "army": "rep_asturias",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 30,
+   "city": "Oviedo",
+   "n": 2,
+   "army": "rep_asturias",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "regular",
+   "prov": 212,
+   "city": "Valencia",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 212,
+   "city": "Valencia",
+   "n": 2,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 236,
+   "city": "Albacete",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 244,
+   "city": "Alicante",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "regular",
+   "prov": 272,
+   "city": "Cartagena",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 272,
+   "city": "Murcia",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 180,
+   "city": "Castellón",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 273,
+   "city": "Jaén",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 299,
+   "city": "Almería",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 303,
+   "city": "Málaga",
+   "n": 2,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "guardia",
+   "prov": 303,
+   "city": "Málaga",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 246,
+   "city": "Badajoz",
+   "n": 2,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "guardia",
+   "prov": 246,
+   "city": "Badajoz",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 233,
+   "city": "Ciudad Real",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 206,
+   "city": "Toledo",
+   "n": 2,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 196,
+   "city": "Mahón",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 237,
+   "city": "Ibiza",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "legion",
+   "prov": 323,
+   "city": "Tetuán",
+   "n": 1,
+   "army": "nac_africa",
+   "tags": [
+    "africa"
+   ]
+  },
+  {
+   "side": "NAC",
+   "tpl": "regulares",
+   "prov": 323,
+   "city": "Tetuán",
+   "n": 1,
+   "army": "nac_africa",
+   "tags": [
+    "africa"
+   ]
+  },
+  {
+   "side": "NAC",
+   "tpl": "regulares",
+   "prov": 316,
+   "city": "Ceuta",
+   "n": 1,
+   "army": "nac_africa",
+   "tags": [
+    "africa"
+   ]
+  },
+  {
+   "side": "NAC",
+   "tpl": "legion",
+   "prov": 328,
+   "city": "Melilla",
+   "n": 1,
+   "army": "nac_africa",
+   "tags": [
+    "africa"
+   ]
+  },
+  {
+   "side": "NAC",
+   "tpl": "regulares",
+   "prov": 328,
+   "city": "Melilla",
+   "n": 1,
+   "army": "nac_africa",
+   "tags": [
+    "africa"
+   ]
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 63,
+   "city": "Pamplona",
+   "n": 3,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 63,
+   "city": "Pamplona",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 91,
+   "city": "Burgos",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 91,
+   "city": "Burgos",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 61,
+   "city": "Vitoria",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 122,
+   "city": "Soria",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 126,
+   "city": "Valladolid",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 126,
+   "city": "Valladolid",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 154,
+   "city": "Salamanca",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 155,
+   "city": "Segovia",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 166,
+   "city": "Ávila",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 288,
+   "city": "Sevilla",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 288,
+   "city": "Sevilla",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 308,
+   "city": "Cádiz",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 278,
+   "city": "Córdoba",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 294,
+   "city": "Granada",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 289,
+   "city": "Huelva",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 310,
+   "city": "Algeciras",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 123,
+   "city": "Zaragoza",
+   "n": 2,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 92,
+   "city": "Huesca",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 184,
+   "city": "Teruel",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 31,
+   "city": "A Coruña",
+   "n": 1,
+   "army": "nac_galicia",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 89,
+   "city": "Vigo",
+   "n": 1,
+   "army": "nac_galicia",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 90,
+   "city": "Ourense",
+   "n": 1,
+   "army": "nac_galicia",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 30,
+   "city": "Oviedo",
+   "n": 1,
+   "army": "nac_oviedo",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "guardia",
+   "prov": 30,
+   "city": "Oviedo",
+   "n": 1,
+   "army": "nac_oviedo",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 204,
+   "city": "Palma",
+   "n": 1,
+   "army": "nac_palma",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 204,
+   "city": "Palma",
+   "n": 1,
+   "army": "nac_palma",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "guardia",
+   "prov": 206,
+   "city": "Toledo",
+   "n": 1,
+   "army": "nac_alcazar",
+   "tags": [
+    "alcazar"
+   ]
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 84,
+   "city": "León",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 84,
+   "city": "León",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 139,
+   "city": "Zamora",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 208,
+   "city": "Cáceres",
+   "n": 2,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 82,
+   "city": "Logroño",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 112,
+   "city": "Palencia",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 53,
+   "city": "Lugo",
+   "n": 1,
+   "army": "nac_galicia",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 89,
+   "city": "Pontevedra",
+   "n": 1,
+   "army": "nac_galicia",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 308,
+   "city": "Jerez",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 63,
+   "city": "Pamplona",
+   "n": 2,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 61,
+   "city": "Vitoria",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 122,
+   "city": "Soria",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 123,
+   "city": "Zaragoza",
+   "n": 2,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 92,
+   "city": "Huesca",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 184,
+   "city": "Teruel",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 91,
+   "city": "Burgos",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 154,
+   "city": "Salamanca",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 294,
+   "city": "Granada",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 278,
+   "city": "Córdoba",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 288,
+   "city": "Sevilla",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 72,
+   "city": "Santiago",
+   "n": 1,
+   "army": "nac_galicia",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 175,
+   "city": "Madrid",
+   "n": 2,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 201,
+   "city": "Talavera",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 161,
+   "city": "Guadalajara",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 130,
+   "city": "Barcelona",
+   "n": 1,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 125,
+   "city": "Lleida",
+   "n": 1,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 236,
+   "city": "Albacete",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 38,
+   "city": "Bilbao",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 37,
+   "city": "Santander",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 239,
+   "city": "Mérida",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 263,
+   "city": "Linares",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 181,
+   "city": "Cuenca",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 235,
+   "city": "Almadén",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 38,
+   "city": "Guernica",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 180,
+   "city": "Castellón",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "guardia",
+   "prov": 212,
+   "city": "Valencia",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 158,
+   "city": "Cuenca-Guadalajara 3",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 192,
+   "city": "Extremadura 3",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 297,
+   "city": "Málaga-Granada 5",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 60,
+   "city": "Valladolid-Palencia 1",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 146,
+   "city": "Cuenca-Guadalajara 1",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 228,
+   "city": "Extremadura 10",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 41,
+   "city": "San Sebastián",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 54,
+   "city": "Burgos-La Rioja 1",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 101,
+   "city": "Huesca-Teruel 3",
+   "n": 1,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 141,
+   "city": "Huesca-Teruel 8",
+   "n": 1,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 168,
+   "city": "Huesca-Teruel 11",
+   "n": 1,
+   "army": "rep_levante",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 257,
+   "city": "Extremadura 14",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 273,
+   "city": "Jaén",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 296,
+   "city": "Málaga-Granada 4",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 30,
+   "city": "Oviedo",
+   "n": 1,
+   "army": "rep_asturias",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 35,
+   "city": "Asturias-Cantabria 3",
+   "n": 1,
+   "army": "rep_asturias",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 44,
+   "city": "Navarra 1",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 47,
+   "city": "Asturias-Cantabria 6",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 120,
+   "city": "Huesca-Teruel 6",
+   "n": 1,
+   "army": "rep_cat",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 150,
+   "city": "Cuenca-Guadalajara 2",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 175,
+   "city": "Madrid",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 183,
+   "city": "Madrid-Toledo 4",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 190,
+   "city": "Madrid-Toledo 6",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 197,
+   "city": "Cuenca-Guadalajara 9",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 201,
+   "city": "Talavera",
+   "n": 1,
+   "army": "rep_centro",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 220,
+   "city": "Extremadura 8",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 251,
+   "city": "Extremadura 12",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 253,
+   "city": "Córdoba-Jaén 1",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 254,
+   "city": "Extremadura 13",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 285,
+   "city": "Córdoba-Jaén 9",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "milicia",
+   "prov": 291,
+   "city": "Málaga-Granada 3",
+   "n": 1,
+   "army": "rep_sur",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 38,
+   "city": "Bilbao",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "REP",
+   "tpl": "gudari",
+   "prov": 40,
+   "city": "Asturias-Cantabria 4",
+   "n": 1,
+   "army": "rep_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 184,
+   "city": "Teruel",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 217,
+   "city": "Extremadura 7",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 261,
+   "city": "Córdoba-Jaén 3",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 284,
+   "city": "Córdoba-Jaén 8",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 294,
+   "city": "Granada",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 48,
+   "city": "León-Zamora 1",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 55,
+   "city": "Euskadi 1",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 174,
+   "city": "Madrid-Toledo 3",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 176,
+   "city": "Zaragoza 10",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 210,
+   "city": "Extremadura 6",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 46,
+   "city": "Asturias-Cantabria 5",
+   "n": 1,
+   "army": "nac_oviedo",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 63,
+   "city": "Pamplona",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 66,
+   "city": "Valladolid-Palencia 2",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 69,
+   "city": "Huesca-Teruel 1",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 74,
+   "city": "Burgos-La Rioja 2",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 115,
+   "city": "Huesca-Teruel 4",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 129,
+   "city": "Burgos-La Rioja 9",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 131,
+   "city": "Huesca-Teruel 7",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 137,
+   "city": "Burgos-La Rioja 10",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 155,
+   "city": "Segovia",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 159,
+   "city": "Huesca-Teruel 10",
+   "n": 1,
+   "army": "nac_aragon",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 166,
+   "city": "Ávila",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 170,
+   "city": "Madrid-Toledo 2",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 208,
+   "city": "Cáceres",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 209,
+   "city": "Extremadura 5",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 262,
+   "city": "Córdoba-Jaén 4",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 270,
+   "city": "Sevilla-Cádiz 1",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 271,
+   "city": "Sevilla-Cádiz 2",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 276,
+   "city": "Sevilla-Cádiz 3",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "regular",
+   "prov": 298,
+   "city": "Málaga-Granada 6",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 306,
+   "city": "Málaga-Granada 8",
+   "n": 1,
+   "army": "nac_sur",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 34,
+   "city": "Asturias-Cantabria 2",
+   "n": 1,
+   "army": "nac_oviedo",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 58,
+   "city": "Navarra 2",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "requete",
+   "prov": 61,
+   "city": "Vitoria",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  },
+  {
+   "side": "NAC",
+   "tpl": "falange",
+   "prov": 67,
+   "city": "León-Zamora 4",
+   "n": 1,
+   "army": "nac_norte",
+   "tags": []
+  }
+ ]
+}

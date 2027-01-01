@@ -1,0 +1,826 @@
+{
+  "REP": [
+    {
+      "id": "f_mob",
+      "name": "Seferberlik Planı",
+      "days": 8,
+      "req": [],
+      "desc": "Yedekler çağrıldı: +60 bin insan gücü, +20 teçhizat.",
+      "effects": [
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 60
+        },
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 20
+        }
+      ]
+    },
+    {
+      "id": "f_ind",
+      "name": "Savaş Sanayisi Programı",
+      "days": 14,
+      "req": [
+        "f_mob"
+      ],
+      "desc": "Fabrikalar savaş üretimine geçiyor: +40 teçhizat, +30 SG.",
+      "effects": [
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 40
+        },
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 30
+        }
+      ]
+    },
+    {
+      "id": "f_dcr",
+      "name": "Zırhlı Tümenler (DCR/DLM)",
+      "days": 14,
+      "req": [
+        "f_mob"
+      ],
+      "desc": "Zırh üretimi hızlanır: +10 zırh teçhizatı, Zırh araştırması +1.",
+      "effects": [
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "tank",
+          "v": 10
+        },
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "arm",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "f_maginot",
+      "name": "Maginot Hattı Garnizonları",
+      "days": 10,
+      "req": [
+        "f_mob"
+      ],
+      "desc": "Lorraine ve Alsace'ta +1 tahkimat, +3 moral.",
+      "effects": [
+        {
+          "t": "state_build",
+          "side": "SELF",
+          "state": "fra_5",
+          "k": "fort",
+          "v": 1
+        },
+        {
+          "t": "state_build",
+          "side": "SELF",
+          "state": "fra_5",
+          "k": "fort",
+          "v": 1
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 3
+        }
+      ]
+    },
+    {
+      "id": "f_uk",
+      "name": "İngiltere ile Ortak Karargâh",
+      "days": 12,
+      "req": [
+        "f_mob"
+      ],
+      "desc": "Gort ile eşgüdüm: +25 SG ve Cherbourg'a 1 İngiliz tümeni.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 25
+        },
+        {
+          "t": "spawn",
+          "side": "SELF",
+          "city": "Cherbourg",
+          "tpl": "bef_inf",
+          "n": 1,
+          "tags": [
+            "BEF"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f_air",
+      "name": "Armée de l'Air Modernizasyonu",
+      "days": 14,
+      "req": [
+        "f_ind"
+      ],
+      "desc": "+1 hava kanadı, +10 avcı teçhizatı.",
+      "effects": [
+        {
+          "t": "air",
+          "side": "SELF",
+          "v": 1
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "fighter",
+          "v": 10
+        }
+      ]
+    },
+    {
+      "id": "f_doc",
+      "name": "Hareketli Savunma Doktrini",
+      "days": 16,
+      "req": [
+        "f_dcr"
+      ],
+      "desc": "Doktrin +1, +4 moral.",
+      "effects": [
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "doc",
+          "v": 1
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 4
+        }
+      ]
+    }
+  ],
+  "NAC": [
+    {
+      "id": "g_mob",
+      "name": "Savaş Ekonomisi",
+      "days": 8,
+      "req": [],
+      "desc": "Dört Yıllık Plan ve savaş üretimi: +30 SG, +20 teçhizat.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 30
+        },
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 20
+        }
+      ]
+    },
+    {
+      "id": "g_panzer",
+      "name": "Panzer Programı",
+      "days": 12,
+      "req": [
+        "g_mob"
+      ],
+      "desc": "+10 zırh teçhizatı, Zırh araştırması +1.",
+      "effects": [
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "tank",
+          "v": 10
+        },
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "arm",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "g_sichel",
+      "name": "Sichelschnitt (Orak Darbesi) Planı",
+      "days": 10,
+      "req": [
+        "g_mob"
+      ],
+      "desc": "Ardennes'ten Sedan'a ana darbe planı: +5 moral, +20 SG.",
+      "effects": [
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 5
+        },
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 20
+        }
+      ]
+    },
+    {
+      "id": "g_luft",
+      "name": "Luftwaffe Genişletmesi",
+      "days": 14,
+      "req": [
+        "g_mob"
+      ],
+      "desc": "+1 hava kanadı, +10 avcı, +6 yakın destek teçhizatı.",
+      "effects": [
+        {
+          "t": "air",
+          "side": "SELF",
+          "v": 1
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "fighter",
+          "v": 10
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "cas",
+          "v": 6
+        }
+      ]
+    },
+    {
+      "id": "g_art",
+      "name": "Kuşatma Topçusu (Maginot)",
+      "days": 12,
+      "req": [
+        "g_mob"
+      ],
+      "desc": "+12 topçu teçhizatı, Topçu araştırması +1.",
+      "effects": [
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "art",
+          "v": 12
+        },
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "art",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "g_mot",
+      "name": "Motorizasyon",
+      "days": 12,
+      "req": [
+        "g_panzer"
+      ],
+      "desc": "Piyade araştırması +1, +40 bin insan gücü.",
+      "effects": [
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "inf",
+          "v": 1
+        },
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 40
+        }
+      ]
+    },
+    {
+      "id": "g_doc",
+      "name": "Blitzkrieg Doktrini",
+      "days": 15,
+      "req": [
+        "g_panzer"
+      ],
+      "desc": "Doktrin +1, +5 moral.",
+      "effects": [
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "doc",
+          "v": 1
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 5
+        }
+      ]
+    },
+    {
+      "id": "g_ss",
+      "name": "SS-Verfügungstruppe Genişlemesi",
+      "days": 12,
+      "req": [
+        "g_mob"
+      ],
+      "desc": "SS motorlu tümeni eğitilebilir, +30 bin insan gücü.",
+      "effects": [
+        {
+          "t": "unlock",
+          "side": "SELF",
+          "tpl": "ss_vt"
+        },
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 30
+        }
+      ]
+    }
+  ],
+  "TUR": [
+    {
+      "id": "tur_montreux",
+      "name": "Montrö Boğazlar Sözleşmesi",
+      "days": 10,
+      "req": [],
+      "desc": "Boğazlar üzerindeki tam egemenlik yeniden kazanılır: +40 SG, +5 moral.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 40
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 5
+        }
+      ]
+    },
+    {
+      "id": "tur_isbank",
+      "name": "İş Bankası'nın Tam Entegrasyonu",
+      "days": 12,
+      "req": [
+        "tur_montreux"
+      ],
+      "desc": "Özel sermaye ve sanayi hamlesi: +30 SG, +15 teçhizat.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 30
+        },
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 15
+        }
+      ]
+    },
+    {
+      "id": "tur_etatism",
+      "name": "Devletçilik Politikasını Sürdür",
+      "days": 12,
+      "req": [
+        "tur_montreux"
+      ],
+      "desc": "Devlet öncülüğünde planlı üretim: +30 teçhizat, +20 bin insan gücü.",
+      "effects": [
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 30
+        },
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 20
+        }
+      ]
+    },
+    {
+      "id": "tur_millet",
+      "name": "Millet Mektepleri",
+      "days": 10,
+      "req": [
+        "tur_isbank"
+      ],
+      "desc": "Eğitim ve okuryazarlık seferberliği: +25 SG, Piyade araştırması +1.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 25
+        },
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "inf",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "tur_six_arrows",
+      "name": "Altı Ok'u Onayla",
+      "days": 10,
+      "req": [
+        "tur_etatism"
+      ],
+      "desc": "Cumhuriyetin temel ilkeleri anayasaya işlenir: +35 SG, +4 moral.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 35
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 4
+        }
+      ]
+    },
+    {
+      "id": "tur_sumerbank",
+      "name": "Sümerbank Sanayileşmesi",
+      "days": 14,
+      "req": [
+        "tur_etatism"
+      ],
+      "desc": "Tekstil ve ağır sanayi yatırımları: +40 teçhizat, +10 topçu.",
+      "effects": [
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 40
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "art",
+          "v": 10
+        }
+      ]
+    },
+    {
+      "id": "tur_second_plan",
+      "name": "İkinci Beş Yıllık Plan",
+      "days": 14,
+      "req": [
+        "tur_sumerbank"
+      ],
+      "desc": "Büyük sanayi atılımı: +50 teçhizat, +30 bin insan gücü.",
+      "effects": [
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 50
+        },
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 30
+        }
+      ]
+    },
+    {
+      "id": "tur_anadolu",
+      "name": "Anadolu Ajansı'nı Özelleştir",
+      "days": 10,
+      "req": [
+        "tur_isbank"
+      ],
+      "desc": "Demokratik reform dalgası: +25 SG, +2 moral.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 25
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 2
+        }
+      ]
+    },
+    {
+      "id": "tur_multiparty",
+      "name": "Çok Partili Seçimlere Hazırlık",
+      "days": 12,
+      "req": [
+        "tur_anadolu"
+      ],
+      "desc": "Siyasi açılım ve meclis temsiliyeti: +40 SG, +30 bin insan gücü.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 40
+        },
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 30
+        }
+      ]
+    },
+    {
+      "id": "tur_sanayiciler",
+      "name": "Sanayiciler",
+      "days": 12,
+      "req": [
+        "tur_six_arrows"
+      ],
+      "desc": "Özel girişimle işbirliği: +20 SG, +25 teçhizat.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 20
+        },
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 25
+        }
+      ]
+    },
+    {
+      "id": "tur_debt_council",
+      "name": "Düyûn-ı Umûmiye ile İşbirliği",
+      "days": 12,
+      "req": [
+        "tur_sanayiciler"
+      ],
+      "desc": "Borçların yeniden yapılandırılması: +50 SG, +10 zırh teçhizatı.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 50
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "tank",
+          "v": 10
+        }
+      ]
+    },
+    {
+      "id": "tur_future",
+      "name": "Geleceğimizi Değerlendir",
+      "days": 10,
+      "req": [
+        "tur_six_arrows"
+      ],
+      "desc": "Dış politikada yeni stratejik yönelim: +25 SG, +3 moral.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 25
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 3
+        }
+      ]
+    },
+    {
+      "id": "tur_hatay",
+      "name": "Hatay Meselesi",
+      "days": 12,
+      "req": [
+        "tur_future"
+      ],
+      "desc": "İskenderun Sancağı için diplomatik baskı: +35 SG, +4 moral.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 35
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 4
+        }
+      ]
+    },
+    {
+      "id": "tur_peace_world",
+      "name": "Yurtta Sulh Cihanda Sulh",
+      "days": 12,
+      "req": [
+        "tur_hatay"
+      ],
+      "desc": "Kemalist tarafsızlık ve yüksek istikrar: +50 SG, +6 moral.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 50
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 6
+        }
+      ]
+    },
+    {
+      "id": "tur_saadabad",
+      "name": "Sadabat Paktı",
+      "days": 12,
+      "req": [
+        "tur_future"
+      ],
+      "desc": "İran, Irak ve Afganistan ile bölgesel pakt: +30 SG, +30 bin insan gücü.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 30
+        },
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 30
+        }
+      ]
+    },
+    {
+      "id": "tur_balkan",
+      "name": "Balkan Bütünlüğüne Öncelik",
+      "days": 12,
+      "req": [
+        "tur_future"
+      ],
+      "desc": "Balkan Antantı savunma eşgüdümü: +25 SG, +4 moral.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 25
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 4
+        }
+      ]
+    },
+    {
+      "id": "tur_revive_rev",
+      "name": "Türk Devrimciliğini Canlandır",
+      "days": 12,
+      "req": [
+        "tur_six_arrows"
+      ],
+      "desc": "Toplumsal ve askeri seferberlik: +40 bin insan gücü, +3 moral.",
+      "effects": [
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 40
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 3
+        }
+      ]
+    },
+    {
+      "id": "tur_kadro",
+      "name": "Kadro Hareketini Canlandır",
+      "days": 12,
+      "req": [
+        "tur_revive_rev"
+      ],
+      "desc": "İdeolojik ve ekonomik kadrolaşma: +35 SG, +20 teçhizat.",
+      "effects": [
+        {
+          "t": "pp",
+          "side": "SELF",
+          "v": 35
+        },
+        {
+          "t": "equipment",
+          "side": "SELF",
+          "v": 20
+        }
+      ]
+    },
+    {
+      "id": "tur_nat",
+      "name": "Türk Milliyetçiliğini Güçlendir",
+      "days": 12,
+      "req": [
+        "tur_revive_rev"
+      ],
+      "desc": "Askeri disiplin ve yurtseverlik: +50 bin insan gücü, +5 moral.",
+      "effects": [
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 50
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 5
+        }
+      ]
+    },
+    {
+      "id": "tur_ottoman",
+      "name": "Geçmişe Dönüş (Osmanlı Yolu)",
+      "days": 16,
+      "req": [
+        "tur_nat"
+      ],
+      "desc": "Tarihi mirası canlandırma: +60 bin insan gücü, +6 moral, +10 zırh.",
+      "effects": [
+        {
+          "t": "manpower",
+          "side": "SELF",
+          "v": 60
+        },
+        {
+          "t": "moral",
+          "side": "SELF",
+          "v": 6
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "tank",
+          "v": 10
+        }
+      ]
+    },
+    {
+      "id": "tur_great_war",
+      "name": "Büyük Savaş'tan Dersler",
+      "days": 12,
+      "req": [],
+      "desc": "Çanakkale ve Kurtuluş Savaşı tecrübesi: Doktrin +1, Topçu +1.",
+      "effects": [
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "doc",
+          "v": 1
+        },
+        {
+          "t": "tech",
+          "side": "SELF",
+          "branch": "art",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "tur_hava_okulu",
+      "name": "Hava Okulu Modernizasyonu",
+      "days": 14,
+      "req": [
+        "tur_great_war"
+      ],
+      "desc": "Türk Hava Kuvvetleri genişlemesi: +1 hava kanadı, +10 avcı, +6 yakın destek.",
+      "effects": [
+        {
+          "t": "air",
+          "side": "SELF",
+          "v": 1
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "fighter",
+          "v": 10
+        },
+        {
+          "t": "eq",
+          "side": "SELF",
+          "item": "cas",
+          "v": 6
+        }
+      ]
+    }
+  ]
+}

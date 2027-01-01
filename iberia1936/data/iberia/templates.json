@@ -1,0 +1,122 @@
+{
+ "milicia": {
+  "name": "Milis Taburu",
+  "org": 35,
+  "hp": 40,
+  "atk": 5,
+  "df": 8,
+  "speed": 1.0,
+  "sup": 1.0,
+  "cost": 14
+ },
+ "guardia": {
+  "name": "Asalto/Sivil Muhafız",
+  "org": 50,
+  "hp": 45,
+  "atk": 8,
+  "df": 10,
+  "speed": 1.0,
+  "sup": 1.0,
+  "cost": 28
+ },
+ "regular": {
+  "name": "Muvazzaf Tümen",
+  "org": 55,
+  "hp": 50,
+  "atk": 9,
+  "df": 11,
+  "speed": 1.0,
+  "sup": 1.1,
+  "cost": 30
+ },
+ "brigada_mixta": {
+  "name": "Karma Tugay",
+  "org": 52,
+  "hp": 50,
+  "atk": 9,
+  "df": 11,
+  "speed": 1.0,
+  "sup": 1.0,
+  "cost": 28
+ },
+ "requete": {
+  "name": "Requeté (Karlist)",
+  "org": 45,
+  "hp": 40,
+  "atk": 8,
+  "df": 9,
+  "speed": 1.0,
+  "sup": 0.9,
+  "cost": 22
+ },
+ "falange": {
+  "name": "Falanj Milisi",
+  "org": 36,
+  "hp": 36,
+  "atk": 6,
+  "df": 8,
+  "speed": 1.0,
+  "sup": 0.9,
+  "cost": 12
+ },
+ "regulares": {
+  "name": "Regulares (Fas)",
+  "org": 65,
+  "hp": 50,
+  "atk": 13,
+  "df": 11,
+  "speed": 1.15,
+  "sup": 1.0,
+  "cost": 40
+ },
+ "legion": {
+  "name": "Yabancı Lejyon",
+  "org": 72,
+  "hp": 55,
+  "atk": 15,
+  "df": 12,
+  "speed": 1.1,
+  "sup": 1.1,
+  "cost": 45
+ },
+ "gudari": {
+  "name": "Bask Gudari",
+  "org": 45,
+  "hp": 42,
+  "atk": 7,
+  "df": 10,
+  "speed": 1.0,
+  "sup": 1.0,
+  "cost": 22
+ },
+ "intl": {
+  "name": "Enternasyonal Tugay",
+  "org": 62,
+  "hp": 45,
+  "atk": 13,
+  "df": 12,
+  "speed": 1.0,
+  "sup": 1.1,
+  "cost": 40
+ },
+ "ctv": {
+  "name": "İtalyan CTV",
+  "org": 62,
+  "hp": 50,
+  "atk": 12,
+  "df": 11,
+  "speed": 1.2,
+  "sup": 1.3,
+  "cost": 40
+ },
+ "tank": {
+  "name": "Zırh Taburu",
+  "org": 50,
+  "hp": 28,
+  "atk": 17,
+  "df": 7,
+  "speed": 1.3,
+  "sup": 1.6,
+  "cost": 55
+ }
+}

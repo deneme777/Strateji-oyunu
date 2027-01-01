@@ -1,0 +1,1401 @@
+{
+  "sides": {
+    "REP": {
+      "name": "Müttefikler (Fransa)",
+      "color": [
+        0.2,
+        0.42,
+        0.85
+      ],
+      "capital": 135,
+      "equipment": 80,
+      "trainable": [
+        "fra_inf",
+        "fra_res",
+        "fra_colonial",
+        "fra_fort",
+        "fra_mot",
+        "dlm",
+        "dcr"
+      ]
+    },
+    "NAC": {
+      "name": "Almanya",
+      "color": [
+        0.36,
+        0.37,
+        0.42
+      ],
+      "capital": 54,
+      "equipment": 90,
+      "trainable": [
+        "ger_inf",
+        "ger_inf2",
+        "ger_mot",
+        "panzer",
+        "ger_jager"
+      ]
+    }
+  },
+  "generals": [
+    {
+      "id": 1,
+      "name": "Maurice Gamelin",
+      "side": "REP",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 2,
+      "name": "Georges Blanchard",
+      "side": "REP",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 3,
+      "name": "Henri Giraud",
+      "side": "REP",
+      "atk": 2,
+      "df": 2
+    },
+    {
+      "id": 4,
+      "name": "André Corap",
+      "side": "REP",
+      "atk": 1,
+      "df": 2
+    },
+    {
+      "id": 5,
+      "name": "Charles Huntziger",
+      "side": "REP",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 6,
+      "name": "Charles Condé",
+      "side": "REP",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 7,
+      "name": "Victor Requin",
+      "side": "REP",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 8,
+      "name": "Charles Bourret",
+      "side": "REP",
+      "atk": 1,
+      "df": 3
+    },
+    {
+      "id": 9,
+      "name": "Jean Garchery",
+      "side": "REP",
+      "atk": 2,
+      "df": 2
+    },
+    {
+      "id": 10,
+      "name": "Alphonse Georges",
+      "side": "REP",
+      "atk": 2,
+      "df": 4
+    },
+    {
+      "id": 11,
+      "name": "Lord Gort",
+      "side": "REP",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 12,
+      "name": "Charles de Gaulle",
+      "side": "REP",
+      "atk": 4,
+      "df": 2
+    },
+    {
+      "id": 13,
+      "name": "René Olry",
+      "side": "REP",
+      "atk": 1,
+      "df": 4
+    },
+    {
+      "id": 21,
+      "name": "Fedor von Bock",
+      "side": "NAC",
+      "atk": 3,
+      "df": 3
+    },
+    {
+      "id": 22,
+      "name": "Gerd von Rundstedt",
+      "side": "NAC",
+      "atk": 3,
+      "df": 4
+    },
+    {
+      "id": 23,
+      "name": "Wilhelm von Leeb",
+      "side": "NAC",
+      "atk": 2,
+      "df": 4
+    },
+    {
+      "id": 24,
+      "name": "Walter von Reichenau",
+      "side": "NAC",
+      "atk": 4,
+      "df": 2
+    },
+    {
+      "id": 25,
+      "name": "Georg von Küchler",
+      "side": "NAC",
+      "atk": 3,
+      "df": 2
+    },
+    {
+      "id": 26,
+      "name": "Günther von Kluge",
+      "side": "NAC",
+      "atk": 3,
+      "df": 3
+    },
+    {
+      "id": 27,
+      "name": "Wilhelm List",
+      "side": "NAC",
+      "atk": 3,
+      "df": 3
+    },
+    {
+      "id": 28,
+      "name": "Ernst Busch",
+      "side": "NAC",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 29,
+      "name": "Heinz Guderian",
+      "side": "NAC",
+      "atk": 5,
+      "df": 2
+    },
+    {
+      "id": 30,
+      "name": "Ewald von Kleist",
+      "side": "NAC",
+      "atk": 3,
+      "df": 2
+    },
+    {
+      "id": 31,
+      "name": "Erwin von Witzleben",
+      "side": "NAC",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 32,
+      "name": "Friedrich Dollmann",
+      "side": "NAC",
+      "atk": 2,
+      "df": 3
+    },
+    {
+      "id": 33,
+      "name": "Erwin Rommel",
+      "side": "NAC",
+      "atk": 5,
+      "df": 1
+    }
+  ],
+  "armies": [
+    {
+      "key": "f_1",
+      "side": "REP",
+      "name": "1. Ordu (Kuzey)",
+      "general": 2
+    },
+    {
+      "key": "f_7",
+      "side": "REP",
+      "name": "7. Ordu (Sahil)",
+      "general": 3
+    },
+    {
+      "key": "f_9",
+      "side": "REP",
+      "name": "9. Ordu (Meuse)",
+      "general": 4
+    },
+    {
+      "key": "f_2",
+      "side": "REP",
+      "name": "2. Ordu (Sedan)",
+      "general": 5
+    },
+    {
+      "key": "f_3",
+      "side": "REP",
+      "name": "3. Ordu (Metz)",
+      "general": 6
+    },
+    {
+      "key": "f_4",
+      "side": "REP",
+      "name": "4. Ordu (Saar)",
+      "general": 7
+    },
+    {
+      "key": "f_5",
+      "side": "REP",
+      "name": "5. Ordu (Alsace)",
+      "general": 8
+    },
+    {
+      "key": "f_8",
+      "side": "REP",
+      "name": "8. Ordu (Belfort)",
+      "general": 9
+    },
+    {
+      "key": "f_res",
+      "side": "REP",
+      "name": "Genel Yedek / Zırhlı Kuvvetler",
+      "general": 12
+    },
+    {
+      "key": "f_alp",
+      "side": "REP",
+      "name": "Alp Ordusu",
+      "general": 13
+    },
+    {
+      "key": "bef",
+      "side": "REP",
+      "name": "İngiliz Seferi Kuvveti (BEF)",
+      "general": 11
+    },
+    {
+      "key": "g_18",
+      "side": "NAC",
+      "name": "18. Ordu (Hollanda)",
+      "general": 25
+    },
+    {
+      "key": "g_6",
+      "side": "NAC",
+      "name": "6. Ordu (Belçika)",
+      "general": 24
+    },
+    {
+      "key": "g_4",
+      "side": "NAC",
+      "name": "4. Ordu (Ardennes)",
+      "general": 26
+    },
+    {
+      "key": "g_pz",
+      "side": "NAC",
+      "name": "Panzergruppe Kleist",
+      "general": 30
+    },
+    {
+      "key": "g_12",
+      "side": "NAC",
+      "name": "12. Ordu",
+      "general": 27
+    },
+    {
+      "key": "g_16",
+      "side": "NAC",
+      "name": "16. Ordu",
+      "general": 28
+    },
+    {
+      "key": "g_1",
+      "side": "NAC",
+      "name": "1. Ordu (Saar)",
+      "general": 31
+    },
+    {
+      "key": "g_7",
+      "side": "NAC",
+      "name": "7. Ordu (Yukarı Ren)",
+      "general": 32
+    },
+    {
+      "key": "g_res",
+      "side": "NAC",
+      "name": "OKH Yedeği",
+      "general": null
+    }
+  ],
+  "units": [
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 35,
+      "city": "Kleve",
+      "n": 3,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "panzer",
+      "prov": 35,
+      "city": "Kleve",
+      "n": 1,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_mot",
+      "prov": 35,
+      "city": "Kleve",
+      "n": 1,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 38,
+      "city": "Münster",
+      "n": 2,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 23,
+      "city": "Lingen",
+      "n": 1,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 24,
+      "city": "Rheine",
+      "n": 1,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 65,
+      "city": "Mönchengladbach",
+      "n": 3,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 84,
+      "city": "Aachen",
+      "n": 5,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "panzer",
+      "prov": 84,
+      "city": "Aachen",
+      "n": 2,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 66,
+      "city": "Köln",
+      "n": 2,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "para",
+      "prov": 66,
+      "city": "Köln",
+      "n": 2,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 86,
+      "city": "Bonn",
+      "n": 2,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "panzer",
+      "prov": 100,
+      "city": "Prüm",
+      "n": 2,
+      "army": "g_4",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_mot",
+      "prov": 100,
+      "city": "Prüm",
+      "n": 1,
+      "army": "g_4",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 100,
+      "city": "Prüm",
+      "n": 3,
+      "army": "g_4",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "panzer",
+      "prov": 122,
+      "city": "Trier",
+      "n": 3,
+      "army": "g_pz",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_mot",
+      "prov": 122,
+      "city": "Trier",
+      "n": 2,
+      "army": "g_pz",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "panzer",
+      "prov": 103,
+      "city": "Koblenz",
+      "n": 2,
+      "army": "g_pz",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_mot",
+      "prov": 103,
+      "city": "Koblenz",
+      "n": 1,
+      "army": "g_pz",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 122,
+      "city": "Trier",
+      "n": 2,
+      "army": "g_16",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 103,
+      "city": "Koblenz",
+      "n": 3,
+      "army": "g_12",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 104,
+      "city": "Mainz",
+      "n": 3,
+      "army": "g_12",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 123,
+      "city": "Saarbrücken",
+      "n": 5,
+      "army": "g_1",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 145,
+      "city": "Kaiserslautern",
+      "n": 5,
+      "army": "g_1",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 146,
+      "city": "Mannheim",
+      "n": 2,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 147,
+      "city": "Karlsruhe",
+      "n": 3,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 171,
+      "city": "Baden-Baden",
+      "n": 2,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 170,
+      "city": "Offenburg",
+      "n": 2,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 187,
+      "city": "Freiburg",
+      "n": 2,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_jager",
+      "prov": 187,
+      "city": "Freiburg",
+      "n": 1,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 204,
+      "city": "Lörrach",
+      "n": 1,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 106,
+      "city": "Frankfurt",
+      "n": 1,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 53,
+      "city": "Kassel",
+      "n": 3,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 41,
+      "city": "Hannover",
+      "n": 3,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 54,
+      "city": "Berlin",
+      "n": 2,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ss_vt",
+      "prov": 54,
+      "city": "Berlin",
+      "n": 2,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 108,
+      "city": "Würzburg",
+      "n": 2,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 148,
+      "city": "Stuttgart",
+      "n": 2,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 69,
+      "city": "Siegen",
+      "n": 2,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_mot",
+      "prov": 105,
+      "city": "Gießen",
+      "n": 1,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 76,
+      "city": "Lille",
+      "n": 3,
+      "army": "f_1",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "dlm",
+      "prov": 76,
+      "city": "Lille",
+      "n": 1,
+      "army": "f_1",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_mot",
+      "prov": 76,
+      "city": "Lille",
+      "n": 1,
+      "army": "f_1",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 94,
+      "city": "Cambrai",
+      "n": 2,
+      "army": "f_1",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "dcr",
+      "prov": 94,
+      "city": "Cambrai",
+      "n": 1,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "bef_inf",
+      "prov": 76,
+      "city": "Lille",
+      "n": 3,
+      "army": "bef",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "bef_inf",
+      "prov": 93,
+      "city": "Arras",
+      "n": 3,
+      "army": "bef",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "bef_tank",
+      "prov": 93,
+      "city": "Arras",
+      "n": 1,
+      "army": "bef",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "bef_inf",
+      "prov": 94,
+      "city": "Cambrai",
+      "n": 2,
+      "army": "bef",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "bef_inf",
+      "prov": 91,
+      "city": "Amiens",
+      "n": 1,
+      "army": "bef",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 55,
+      "city": "Dunkerque",
+      "n": 2,
+      "army": "f_7",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_mot",
+      "prov": 55,
+      "city": "Dunkerque",
+      "n": 1,
+      "army": "f_7",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 73,
+      "city": "Calais",
+      "n": 1,
+      "army": "f_7",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 95,
+      "city": "Hirson",
+      "n": 2,
+      "army": "f_9",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 95,
+      "city": "Hirson",
+      "n": 1,
+      "army": "f_9",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 118,
+      "city": "Charleville",
+      "n": 2,
+      "army": "f_9",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 118,
+      "city": "Charleville",
+      "n": 1,
+      "army": "f_9",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "dlm",
+      "prov": 118,
+      "city": "Charleville",
+      "n": 1,
+      "army": "f_9",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 119,
+      "city": "Sedan",
+      "n": 2,
+      "army": "f_2",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 119,
+      "city": "Sedan",
+      "n": 1,
+      "army": "f_2",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 141,
+      "city": "Verdun",
+      "n": 2,
+      "army": "f_2",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 141,
+      "city": "Verdun",
+      "n": 1,
+      "army": "f_2",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 139,
+      "city": "Bar-le-Duc",
+      "n": 1,
+      "army": "f_2",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "dcr",
+      "prov": 138,
+      "city": "Reims",
+      "n": 2,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "dlm",
+      "prov": 138,
+      "city": "Reims",
+      "n": 1,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_fort",
+      "prov": 121,
+      "city": "Metz",
+      "n": 4,
+      "army": "f_3",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 121,
+      "city": "Metz",
+      "n": 2,
+      "army": "f_3",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 167,
+      "city": "Nancy",
+      "n": 3,
+      "army": "f_3",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "dcr",
+      "prov": 167,
+      "city": "Nancy",
+      "n": 1,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 183,
+      "city": "Toul",
+      "n": 2,
+      "army": "f_3",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 183,
+      "city": "Toul",
+      "n": 2,
+      "army": "f_3",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_fort",
+      "prov": 143,
+      "city": "Sarreguemines",
+      "n": 2,
+      "army": "f_4",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 143,
+      "city": "Sarreguemines",
+      "n": 2,
+      "army": "f_4",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_fort",
+      "prov": 142,
+      "city": "Sarreguemines Batısı",
+      "n": 1,
+      "army": "f_4",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 142,
+      "city": "Sarreguemines Batısı",
+      "n": 1,
+      "army": "f_4",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_fort",
+      "prov": 144,
+      "city": "Bitche",
+      "n": 3,
+      "army": "f_4",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 144,
+      "city": "Bitche",
+      "n": 1,
+      "army": "f_4",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_fort",
+      "prov": 169,
+      "city": "Strasbourg",
+      "n": 2,
+      "army": "f_5",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 169,
+      "city": "Strasbourg",
+      "n": 2,
+      "army": "f_5",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 186,
+      "city": "Colmar",
+      "n": 2,
+      "army": "f_5",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 203,
+      "city": "Mulhouse",
+      "n": 1,
+      "army": "f_5",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 202,
+      "city": "Belfort",
+      "n": 1,
+      "army": "f_8",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_fort",
+      "prov": 202,
+      "city": "Belfort",
+      "n": 1,
+      "army": "f_8",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 184,
+      "city": "Épinal",
+      "n": 2,
+      "army": "f_8",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 200,
+      "city": "Besançon",
+      "n": 2,
+      "army": "f_8",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 198,
+      "city": "Dijon",
+      "n": 2,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 135,
+      "city": "Paris",
+      "n": 3,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 112,
+      "city": "Rouen",
+      "n": 2,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 178,
+      "city": "Orléans",
+      "n": 2,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 91,
+      "city": "Amiens",
+      "n": 1,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 165,
+      "city": "Troyes",
+      "n": 1,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 182,
+      "city": "Chaumont",
+      "n": 1,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_colonial",
+      "prov": 242,
+      "city": "Lyon",
+      "n": 2,
+      "army": "f_alp",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_inf",
+      "prov": 261,
+      "city": "Grenoble",
+      "n": 3,
+      "army": "f_alp",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 291,
+      "city": "Nice",
+      "n": 1,
+      "army": "f_alp",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_colonial",
+      "prov": 300,
+      "city": "Marseille",
+      "n": 2,
+      "army": "f_alp",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_colonial",
+      "prov": 284,
+      "city": "Toulouse",
+      "n": 2,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "REP",
+      "tpl": "fra_res",
+      "prov": 252,
+      "city": "Bordeaux",
+      "n": 1,
+      "army": "f_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 35,
+      "city": "Kleve",
+      "n": 3,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 38,
+      "city": "Münster",
+      "n": 3,
+      "army": "g_18",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 65,
+      "city": "Mönchengladbach",
+      "n": 3,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 84,
+      "city": "Aachen",
+      "n": 3,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 66,
+      "city": "Köln",
+      "n": 2,
+      "army": "g_6",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 100,
+      "city": "Prüm",
+      "n": 3,
+      "army": "g_4",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 100,
+      "city": "Prüm",
+      "n": 2,
+      "army": "g_4",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 103,
+      "city": "Koblenz",
+      "n": 3,
+      "army": "g_12",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 104,
+      "city": "Mainz",
+      "n": 3,
+      "army": "g_12",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 122,
+      "city": "Trier",
+      "n": 3,
+      "army": "g_16",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 122,
+      "city": "Trier",
+      "n": 2,
+      "army": "g_16",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 123,
+      "city": "Saarbrücken",
+      "n": 3,
+      "army": "g_1",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 145,
+      "city": "Kaiserslautern",
+      "n": 3,
+      "army": "g_1",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 146,
+      "city": "Mannheim",
+      "n": 3,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 147,
+      "city": "Karlsruhe",
+      "n": 1,
+      "army": "g_7",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 106,
+      "city": "Frankfurt",
+      "n": 3,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 53,
+      "city": "Kassel",
+      "n": 1,
+      "army": "g_res",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf",
+      "prov": 122,
+      "city": "Trier",
+      "n": 2,
+      "army": "g_pz",
+      "tags": []
+    },
+    {
+      "side": "NAC",
+      "tpl": "ger_inf2",
+      "prov": 122,
+      "city": "Trier",
+      "n": 2,
+      "army": "g_pz",
+      "tags": []
+    }
+  ]
+}

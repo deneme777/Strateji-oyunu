@@ -1,0 +1,507 @@
+{
+  "id": "west",
+  "title": "Batı Cephesi 1940",
+  "seed": 1940,
+  "cap_moves": 2,
+  "min_prov": 12,
+  "deploy": false,
+  "intro": "Nisan 1940: Garip Savaş sürüyor. Almanya Batı Cephesi için hazırlanıyor; Fransa Maginot Hattı'nın ve İngiliz seferi kuvvetinin arkasında bekliyor. Belçika ve Hollanda tarafsız. Tarafını seç:",
+  "side1_btn": "Fransa ve Müttefikler (Paris)",
+  "side2_btn": "Almanya (Berlin)",
+  "flags": [
+    "flag_fra",
+    "flag_ger"
+  ],
+  "side_tr": [
+    "-",
+    "Müttefik",
+    "Alman",
+    "Tarafsız",
+    "Dış"
+  ],
+  "war_name": "Batı Cephesi 1940 (Nisan – Aralık 1940)",
+  "end_text": "1 Ocak 1941",
+  "start_city": "Paris",
+  "aggressor": "NAC",
+  "attack_date": "1940-05-10",
+  "declare_cost": 15,
+  "collapse": {
+    "REP": 0.5,
+    "NAC": 0.35
+  },
+  "manpower": {
+    "REP": 800,
+    "NAC": 1250
+  },
+  "eq_start": {
+    "REP": {
+      "tank": 16,
+      "art": 40,
+      "fighter": 24,
+      "cas": 8,
+      "bomber": 10
+    },
+    "NAC": {
+      "tank": 26,
+      "art": 44,
+      "fighter": 34,
+      "cas": 18,
+      "bomber": 22
+    }
+  },
+  "ai_tank_w": 0.16,
+  "neutral_colors": {
+    "BEL": [
+      0.9,
+      0.82,
+      0.45
+    ],
+    "NED": [
+      0.93,
+      0.68,
+      0.42
+    ],
+    "LUX": [
+      0.86,
+      0.58,
+      0.62
+    ]
+  },
+  "neutrals": [
+    {
+      "tag": "BEL",
+      "name": "Belçika",
+      "ally": "REP",
+      "army_name": "Belçika Ordusu",
+      "units": [
+        {
+          "city": "Ypres",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Kortrijk",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Gent",
+          "tpl": "bel_inf",
+          "n": 2
+        },
+        {
+          "city": "Anvers",
+          "tpl": "bel_inf",
+          "n": 2
+        },
+        {
+          "city": "Turnhout",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Leuven",
+          "tpl": "bel_inf",
+          "n": 2
+        },
+        {
+          "city": "Leuven",
+          "tpl": "bel_cav",
+          "n": 1
+        },
+        {
+          "city": "Brüksel",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Mons",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Charleroi",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Hasselt",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Liège",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Liège",
+          "tpl": "bel_fort",
+          "n": 2
+        },
+        {
+          "city": "Namur",
+          "tpl": "bel_inf",
+          "n": 1
+        },
+        {
+          "city": "Namur",
+          "tpl": "bel_fort",
+          "n": 1
+        },
+        {
+          "city": "Marche",
+          "tpl": "bel_chas",
+          "n": 1
+        },
+        {
+          "city": "Bastogne",
+          "tpl": "bel_chas",
+          "n": 1
+        },
+        {
+          "city": "Verviers",
+          "tpl": "bel_inf",
+          "n": 1
+        }
+      ],
+      "desc": "Tarafsız. Liège/Namur kaleleri ve Albert Kanalı hattı. Saldırıya uğrarsa Müttefiklere katılır; o zamana kadar Fransız/İngiliz birlikleri giremez."
+    },
+    {
+      "tag": "NED",
+      "name": "Hollanda",
+      "ally": "REP",
+      "army_name": "Hollanda Ordusu",
+      "units": [
+        {
+          "city": "Den Helder",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Haarlem",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Amsterdam",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Lahey",
+          "tpl": "ned_gren",
+          "n": 1
+        },
+        {
+          "city": "Lahey",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Rotterdam",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Arnhem",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Breda",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Eindhoven",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Maastricht",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Zwolle",
+          "tpl": "ned_inf",
+          "n": 1
+        },
+        {
+          "city": "Groningen",
+          "tpl": "ned_inf",
+          "n": 1
+        }
+      ],
+      "desc": "Tarafsız. Nehir ve sular (\"Fortress Holland\") yürüyüşü ve zırh saldırısını yavaşlatır."
+    },
+    {
+      "tag": "LUX",
+      "name": "Lüksemburg",
+      "ally": "REP",
+      "army_name": "Lüksemburg Jandarması",
+      "units": [],
+      "desc": "Tarafsız, neredeyse savunmasız. Ardennes ve Sedan yönündeki en kısa yol buradan geçer."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "uk_div",
+      "side": "REP",
+      "name": "İngiltere: Piyade Takviyesi",
+      "desc": "Cherbourg'a 2 İngiliz piyade tümeni (BEF) çıkarır. Benelüks dahil her yerde kullanılabilir.",
+      "pp": 30,
+      "max": 2,
+      "cd": 45,
+      "hold": "Cherbourg",
+      "effects": [
+        {
+          "t": "spawn",
+          "side": "REP",
+          "city": "Cherbourg",
+          "tpl": "bef_inf",
+          "n": 2,
+          "tags": [
+            "BEF"
+          ]
+        }
+      ],
+      "msg": "İngiliz takviye tümenleri Cherbourg'a çıktı.",
+      "req": "date:1940-05-20"
+    },
+    {
+      "id": "uk_tank",
+      "side": "REP",
+      "name": "İngiltere: Zırhlı Tugay (Matilda)",
+      "desc": "Le Havre'a 1 İngiliz zırhlı tugayı (zırh teçhizatı harcamaz).",
+      "pp": 40,
+      "max": 1,
+      "cd": 45,
+      "hold": "Le Havre",
+      "effects": [
+        {
+          "t": "spawn",
+          "side": "REP",
+          "city": "Le Havre",
+          "tpl": "bef_tank",
+          "n": 1,
+          "tags": [
+            "BEF"
+          ]
+        }
+      ],
+      "msg": "İngiliz zırhlı tugayı Le Havre'a çıktı.",
+      "no_threat": true,
+      "req": "date:1940-05-25"
+    },
+    {
+      "id": "uk_air",
+      "side": "REP",
+      "name": "İngiltere: RAF Avcı/Bombardıman Desteği",
+      "desc": "+10 avcı, +4 yakın destek, +4 bombardıman teçhizatı.",
+      "pp": 35,
+      "max": 4,
+      "cd": 20,
+      "effects": [
+        {
+          "t": "eq",
+          "side": "REP",
+          "item": "fighter",
+          "v": 10
+        },
+        {
+          "t": "eq",
+          "side": "REP",
+          "item": "cas",
+          "v": 4
+        },
+        {
+          "t": "eq",
+          "side": "REP",
+          "item": "bomber",
+          "v": 4
+        }
+      ],
+      "msg": "RAF filoları Fransa'ya konuşlandı."
+    },
+    {
+      "id": "uk_benelux",
+      "side": "REP",
+      "name": "İngiltere: Anvers Çıkarması",
+      "desc": "Belçika savaşa girdikten sonra Anvers limanına 2 İngiliz tümeni çıkarır (Benelüks cephesi).",
+      "pp": 30,
+      "max": 1,
+      "cd": 35,
+      "req": "war:BEL",
+      "hold": "Anvers",
+      "effects": [
+        {
+          "t": "spawn",
+          "side": "REP",
+          "city": "Anvers",
+          "tpl": "bef_inf",
+          "n": 2,
+          "tags": [
+            "BEF"
+          ]
+        }
+      ],
+      "msg": "İngiliz tümenleri Anvers'e çıktı.",
+      "no_threat": true
+    },
+    {
+      "id": "fr_colonial",
+      "side": "REP",
+      "name": "Sömürge Seferberliği (Afrika Ordusu)",
+      "desc": "Marseille'e 2 sömürge tümeni getirir.",
+      "pp": 40,
+      "max": 2,
+      "cd": 45,
+      "hold": "Marseille",
+      "effects": [
+        {
+          "t": "spawn",
+          "side": "REP",
+          "city": "Marseille",
+          "tpl": "fra_colonial",
+          "n": 2
+        }
+      ],
+      "msg": "Sömürge tümenleri Marseille'e ulaştı.",
+      "req": "date:1940-05-25"
+    },
+    {
+      "id": "ger_para_be",
+      "side": "NAC",
+      "name": "Fallschirmjäger: Belçika Kaleleri",
+      "desc": "Eben-Emael tarzı hava indirme: Liège çevresine 2 paraşütçü taburu iner. (Belçika savaştayken)",
+      "pp": 35,
+      "max": 2,
+      "cd": 14,
+      "req": "war:BEL",
+      "hold": "Hasselt",
+      "effects": [
+        {
+          "t": "spawn",
+          "side": "NAC",
+          "city": "Hasselt",
+          "tpl": "para",
+          "n": 2
+        }
+      ],
+      "msg": "Paraşütçüler Albert Kanalı hattına indi."
+    },
+    {
+      "id": "ger_para_nl",
+      "side": "NAC",
+      "name": "Fallschirmjäger: Rotterdam/Lahey",
+      "desc": "Hollanda savaştayken Rotterdam'a hava indirme (2 tabur).",
+      "pp": 35,
+      "max": 2,
+      "cd": 14,
+      "req": "war:NED",
+      "hold": "Rotterdam",
+      "effects": [
+        {
+          "t": "spawn",
+          "side": "NAC",
+          "city": "Rotterdam",
+          "tpl": "para",
+          "n": 2
+        }
+      ],
+      "msg": "Paraşütçüler Rotterdam çevresine indi."
+    },
+    {
+      "id": "ger_panzer_prog",
+      "side": "NAC",
+      "name": "Panzer Üretim Hızlandırma",
+      "desc": "+8 zırh teçhizatı (yeni Panzer tümenleri için).",
+      "pp": 40,
+      "max": 3,
+      "cd": 28,
+      "effects": [
+        {
+          "t": "eq",
+          "side": "NAC",
+          "item": "tank",
+          "v": 8
+        }
+      ],
+      "msg": "Panzer üretimi hızlandırıldı."
+    },
+    {
+      "id": "ger_luft",
+      "side": "NAC",
+      "name": "Luftwaffe Seferberliği",
+      "desc": "+8 avcı, +6 yakın destek, +6 bombardıman teçhizatı.",
+      "pp": 35,
+      "max": 4,
+      "cd": 20,
+      "effects": [
+        {
+          "t": "eq",
+          "side": "NAC",
+          "item": "fighter",
+          "v": 8
+        },
+        {
+          "t": "eq",
+          "side": "NAC",
+          "item": "cas",
+          "v": 6
+        },
+        {
+          "t": "eq",
+          "side": "NAC",
+          "item": "bomber",
+          "v": 6
+        }
+      ],
+      "msg": "Luftwaffe filoları takviye edildi."
+    }
+  ],
+  "help_extra": "BATI CEPHESİ 1940 — YENİLİKLER\nDİPLOMASİ: Belçika, Hollanda ve Lüksemburg başta TARAFSIZDIR; bölgelerine kimse giremez (haritada renkli/gri). Almanya olarak üstteki Diplomasi düğmesinden \"Savaş ilan et\" (SG gerekir) ile ülkeyi savaşa sokarsın; ülke Müttefik tarafa geçer, ordusu belirir. Fransa olarak savaş ilan edemezsin: Almanya 10 Mayıs 1940'ta yapay zekâda otomatik ilan eder; Almanya sen isen zamanlama senin kararın.\nZIRH: Panzer, DLM, DCR ve İngiliz zırhlı tugayları açık arazide (ova, tepelik) çok güçlüdür; orman, dağ, şehir, bataklık ve nehir geçişinde zayıflar. Zırh + piyade birlikte saldırınca \"birleşik silahlar\" bonusu verir. Zırh tümenleri eğitilirken piyade değil ZIRH teçhizatı harcar: Üretim panelinde Zırh hattına fabrika ver. Bunker'lı bölgeye zırh saldırısı çok zayıflar.\nBUNKER / MAGINOT: Haritada ▣ rozetli bölgeler tahkimatlıdır (1-5). Maginot Hattı (Metz–Bitche–Strasbourg) seviye 4-5, Siegfried Hattı seviye 2-3, Liège/Namur/Anvers kaleleri 3-4. Kale Garnizonu tümenleri bunker bölgesinde ek savunma kazanır ama yavaştır. Ardennes ve Sedan ise zayıf korunur — orman ve nehir (Meuse) yürüyüşü yavaşlatır.\nİNGİLTERE: Karar panelinden (Milli → Kararlar) İngiliz piyade, zırhlı tugay ve RAF desteği iste; BEF birlikleri Cherbourg/Le Havre/Anvers limanlarına çıkar ve Fransa'da ve Benelüks'te serbestçe kullanılır.\nZAFER: Paris düşerse Fransa hükümeti bir kez taşınır; sonra başkent düşerse veya bölge kaybı %50'yi aşarsa Fransa çöker. Almanya ise bölgelerinin %65'ini kaybederse çöker. Süre sonu 1 Ocak 1941: puan farkı %12'den azsa beraberlik.",
+  "capitulation": {
+    "REP": 0.42,
+    "NAC": 0.5
+  },
+  "ai_strategy": {
+    "side": "NAC",
+    "spear": [
+      "g_pz",
+      "g_4"
+    ],
+    "hold": [
+      "g_1",
+      "g_7"
+    ],
+    "guard": [
+      "g_16",
+      "g_12",
+      "g_res"
+    ],
+    "stages": [
+      [
+        "Sedan"
+      ],
+      [
+        "Saint-Quentin",
+        "Amiens"
+      ],
+      [
+        "Calais",
+        "Dunkerque",
+        "Lille"
+      ]
+    ],
+    "final": [
+      "Paris"
+    ],
+    "corridor_min": 2
+  },
+  "ai_train_cap": {
+    "NAC": 8
+  }
+}

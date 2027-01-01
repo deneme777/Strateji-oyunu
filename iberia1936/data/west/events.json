@@ -1,0 +1,245 @@
+[
+ {
+  "id": "start",
+  "date": "1940-04-01",
+  "side": "ALL",
+  "title": "Garip Savaş — Batı Cephesi",
+  "text": "Eylül 1939'dan beri iki ordu birbirine bakıyor ama büyük çatışma yok. Fransa Maginot Hattı'na ve İngiliz seferi kuvvetine güveniyor; Almanya Batı için hazırlanıyor. Belçika, Hollanda ve Lüksemburg tarafsız: onlara saldırı ancak savaş ilanıyla başlar (Diplomasi düğmesi). Hazırlık yap, sonra başlat.",
+  "options": [
+   {
+    "text": "Başla",
+    "effects": []
+   }
+  ]
+ },
+ {
+  "id": "norway",
+  "date": "1940-04-09",
+  "side": "ALL",
+  "title": "Danimarka ve Norveç",
+  "text": "Almanya Danimarka'yı ve Norveç'in kritik limanlarını ele geçirdi. Müttefiklerin dikkati kuzeye kaydı; Berlin'de Batı hazırlıkları hızlanıyor.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 3
+     },
+     {
+      "t": "pp",
+      "side": "REP",
+      "v": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gelb_nac",
+  "date": "1940-05-09",
+  "side": "NAC",
+  "title": "Fall Gelb: Emir Bekleniyor",
+  "text": "Hava tahmini uygun. OKW hazır: Belçika ve Hollanda'ya savaş ilanı için Diplomasi ekranını kullan. Ana darbe için Ardennes'ten Sedan'a (Sichelschnitt) zırh yığınağı yap; B Grubu Hollanda ve Belçika'da dikkat çeksin.",
+  "options": [
+   {
+    "text": "Anlaşıldı (+20 SG, +5 moral)",
+    "effects": [
+     {
+      "t": "pp",
+      "side": "NAC",
+      "v": 20
+     },
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gelb_rep",
+  "date": "1940-05-09",
+  "side": "REP",
+  "title": "İstihbarat: Alman Hareketliliği",
+  "text": "Rhin boyunca birlik hareketleri artıyor. Belçika tarafsızlığını koruyor; sınırı geçmeden onlara yardım edemezsin. Alman saldırısı gelirse Dyle Planı: mobil birliklerle Belçika'ya ilerle. Ardennes'i kolay geçilmez sanıp ihmal etme.",
+  "options": [
+   {
+    "text": "Anlaşıldı (+4 moral)",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dow_BEL",
+  "date": "9999-01-01",
+  "side": "ALL",
+  "title": "Belçika Savaşta",
+  "text": "Belçika silahlı kuvvetleri seferber oldu. Fransız ve İngiliz birlikleri artık Belçika topraklarına girebilir. Albert Kanalı, Liège ve Namur kaleleri Müttefik hattının parçası.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": 3
+     },
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dow_NED",
+  "date": "9999-01-01",
+  "side": "ALL",
+  "title": "Hollanda Savaşta",
+  "text": "Hollanda ordusu savaşta. Sular ve nehir hatları (\"Fortress Holland\") savunmanın temeli; Alman zırhı bataklıkta ağır ilerler.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dow_LUX",
+  "date": "9999-01-01",
+  "side": "ALL",
+  "title": "Lüksemburg İşgal Altında",
+  "text": "Lüksemburg savaşa girdi ama direnemeyecek durumda. Ardennes'e giden yol açıldı.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": []
+   }
+  ]
+ },
+ {
+  "id": "dunkirk",
+  "date": "1940-05-27",
+  "side": "ALL",
+  "title": "Dynamo: Manş'ta Tahliye Hazırlığı",
+  "text": "Kuzeydeki kuvvetler denize sıkışırsa İngiliz limanlarından tahliye mümkün. Gemiler Dunkerque, Calais ve Oostende hattını izliyor. Cephe çökmeden önce yedek toparlayın.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": [
+     {
+      "t": "pp",
+      "side": "REP",
+      "v": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "italy",
+  "date": "1940-06-10",
+  "side": "ALL",
+  "title": "İtalya Savaşa Girdi",
+  "text": "Mussolini Fransa'ya savaş ilan etti. Güney Fransa'da Alp cephesi açıldı (bu senaryoda İtalya doğrudan harekete geçmez; Fransız moralini etkiler).",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": -5
+     },
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "battle_britain",
+  "date": "1940-08-13",
+  "side": "ALL",
+  "title": "Britanya Hava Savaşı",
+  "text": "Luftwaffe filolarının çoğu Britanya'ya çevrildi; Batı'da hava desteği azaldı, RAF ise Fransa'ya daha az uçak gönderebiliyor.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": [
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "fighter",
+      "v": -10
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "bomber",
+      "v": -8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "us_aid",
+  "date": "1940-09-01",
+  "side": "REP",
+  "title": "Amerikan Yardımı",
+  "text": "Cash and Carry kapsamında Amerikan silahları geliyor.",
+  "options": [
+   {
+    "text": "Teşekkürler (+20 teçhizat, +4 zırh)",
+    "effects": [
+     {
+      "t": "equipment",
+      "side": "REP",
+      "v": 20
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "tank",
+      "v": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "winter",
+  "date": "1940-11-20",
+  "side": "ALL",
+  "title": "Kış Geliyor",
+  "text": "Çamur ve kar yürüyüşü ve saldırıyı zorlaştırıyor; bunker ve nehir hatlarını tutanlar kazançlı.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": []
+   }
+  ]
+ }
+]

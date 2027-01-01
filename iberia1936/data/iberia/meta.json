@@ -1,0 +1,48 @@
+{
+  "id": "iberia",
+  "title": "İber 1936",
+  "ai_strategy": {
+    "side": "NAC",
+    "spear": [
+      "nac_africa",
+      "nac_sur",
+      "nac_norte"
+    ],
+    "hold": [
+      "nac_aragon",
+      "nac_galicia"
+    ],
+    "guard": [
+      "nac_oviedo",
+      "nac_palma",
+      "nac_alcazar"
+    ],
+    "stages": [
+      [
+        "Badajoz",
+        "Mérida",
+        "Talavera"
+      ],
+      [
+        "Toledo",
+        "Málaga",
+        "Bilbao"
+      ],
+      [
+        "Santander",
+        "San Sebastián",
+        "Tarragona"
+      ]
+    ],
+    "final": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "corridor_min": 2
+  },
+  "ai_train_cap": {
+    "NAC": 8
+  },
+  "aggressor": "NAC"
+}

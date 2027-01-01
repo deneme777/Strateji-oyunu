@@ -1,0 +1,1171 @@
+[
+ {
+  "id": "bel_1",
+  "name": "Brabant Bölgesi",
+  "country": "BEL",
+  "provinces": [
+   44,
+   56,
+   57,
+   58,
+   77
+  ],
+  "center": 58,
+  "slots": 7,
+  "civ": 4,
+  "mil": 1,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Brüksel",
+   "Gent",
+   "Kortrijk",
+   "Ypres"
+  ]
+ },
+ {
+  "id": "bel_2",
+  "name": "Anvers Bölgesi",
+  "country": "BEL",
+  "provinces": [
+   59,
+   60,
+   61,
+   62
+  ],
+  "center": 59,
+  "slots": 5,
+  "civ": 3,
+  "mil": 1,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "coal": 1
+  },
+  "cities": [
+   "Anvers",
+   "Turnhout"
+  ]
+ },
+ {
+  "id": "bel_3",
+  "name": "Charleroi Bölgesi",
+  "country": "BEL",
+  "provinces": [
+   78,
+   79,
+   81,
+   96
+  ],
+  "center": 96,
+  "slots": 4,
+  "civ": 1,
+  "mil": 2,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "steel": 1,
+   "coal": 2
+  },
+  "cities": [
+   "Charleroi",
+   "Hasselt",
+   "Leuven",
+   "Mons"
+  ]
+ },
+ {
+  "id": "bel_4",
+  "name": "Liège-Wallonya Bölgesi",
+  "country": "BEL",
+  "provinces": [
+   80,
+   82,
+   83,
+   97,
+   98,
+   99
+  ],
+  "center": 82,
+  "slots": 6,
+  "civ": 2,
+  "mil": 4,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "steel": 2
+  },
+  "cities": [
+   "Liège",
+   "Namur",
+   "Arlon",
+   "Bastogne",
+   "Marche",
+   "Verviers"
+  ],
+  "fort": 1
+ },
+ {
+  "id": "fra_1",
+  "name": "Nord Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   55,
+   73,
+   74,
+   75,
+   76,
+   92,
+   93,
+   94
+  ],
+  "center": 76,
+  "slots": 7,
+  "civ": 4,
+  "mil": 3,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "coal": 3
+  },
+  "cities": [
+   "Lille",
+   "Calais",
+   "Dunkerque",
+   "Arras",
+   "Cambrai"
+  ]
+ },
+ {
+  "id": "fra_2",
+  "name": "Caen Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   90,
+   110,
+   111,
+   112,
+   113,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   156
+  ],
+  "center": 129,
+  "slots": 7,
+  "civ": 3,
+  "mil": 2,
+  "infra": 3,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Caen",
+   "Cherbourg",
+   "Le Havre",
+   "Rouen",
+   "Alençon",
+   "Dieppe",
+   "Saint-Lô",
+   "Évreux"
+  ]
+ },
+ {
+  "id": "fra_3",
+  "name": "Amiens Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   91,
+   95,
+   114,
+   115,
+   116,
+   117,
+   137
+  ],
+  "center": 91,
+  "slots": 4,
+  "civ": 0,
+  "mil": 0,
+  "infra": 3,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Amiens",
+   "Beauvais",
+   "Compiègne",
+   "Hirson",
+   "Laon",
+   "Saint-Quentin"
+  ]
+ },
+ {
+  "id": "fra_4",
+  "name": "Reims Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   118,
+   119,
+   138,
+   139,
+   140,
+   141,
+   163,
+   164,
+   165,
+   166,
+   181,
+   182
+  ],
+  "center": 138,
+  "slots": 7,
+  "civ": 1,
+  "mil": 1,
+  "infra": 3,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Reims",
+   "Sedan",
+   "Troyes",
+   "Verdun",
+   "Bar-le-Duc",
+   "Charleville",
+   "Chaumont"
+  ]
+ },
+ {
+  "id": "fra_5",
+  "name": "Lorraine Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   121,
+   142,
+   143,
+   144,
+   168,
+   169,
+   186,
+   203
+  ],
+  "center": 121,
+  "slots": 8,
+  "civ": 5,
+  "mil": 4,
+  "infra": 3,
+  "climate": "continental",
+  "res": {
+   "steel": 7
+  },
+  "cities": [
+   "Metz",
+   "Strasbourg",
+   "Mulhouse",
+   "Bitche",
+   "Colmar",
+   "Sarrebourg",
+   "Sarreguemines"
+  ],
+  "fort": 4
+ },
+ {
+  "id": "fra_6",
+  "name": "Île-de-France",
+  "country": "FRA",
+  "provinces": [
+   134,
+   135,
+   136,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162
+  ],
+  "center": 135,
+  "slots": 6,
+  "civ": 14,
+  "mil": 7,
+  "infra": 3,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Paris",
+   "Chartres",
+   "Fontainebleau",
+   "Melun"
+  ]
+ },
+ {
+  "id": "fra_7",
+  "name": "Brest Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   151,
+   152,
+   153,
+   154,
+   174
+  ],
+  "center": 151,
+  "slots": 5,
+  "civ": 1,
+  "mil": 1,
+  "infra": 2,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Brest",
+   "Rennes",
+   "Lorient",
+   "Saint-Brieuc"
+  ]
+ },
+ {
+  "id": "fra_8",
+  "name": "Besançon Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   167,
+   183,
+   184,
+   185,
+   199,
+   200,
+   201,
+   202,
+   221,
+   222
+  ],
+  "center": 200,
+  "slots": 5,
+  "civ": 1,
+  "mil": 1,
+  "infra": 2,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Besançon",
+   "Nancy",
+   "Belfort",
+   "Saint-Dié",
+   "Toul",
+   "Vesoul",
+   "Épinal"
+  ]
+ },
+ {
+  "id": "fra_9",
+  "name": "Angers Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   155,
+   175,
+   176,
+   190,
+   191,
+   192
+  ],
+  "center": 175,
+  "slots": 6,
+  "civ": 2,
+  "mil": 2,
+  "infra": 2,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Angers",
+   "Le Mans",
+   "Nantes",
+   "Mayenne",
+   "Saint-Nazaire",
+   "Saumur"
+  ]
+ },
+ {
+  "id": "fra_10",
+  "name": "Orléans Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   177,
+   178,
+   179,
+   193,
+   194
+  ],
+  "center": 178,
+  "slots": 5,
+  "civ": 2,
+  "mil": 1,
+  "infra": 3,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Orléans",
+   "Tours",
+   "Blois",
+   "Montargis"
+  ]
+ },
+ {
+  "id": "fra_11",
+  "name": "Dijon Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   180,
+   195,
+   196,
+   197,
+   198,
+   217,
+   218,
+   219,
+   220
+  ],
+  "center": 198,
+  "slots": 4,
+  "civ": 1,
+  "mil": 1,
+  "infra": 2,
+  "climate": "continental",
+  "res": {
+   "steel": 1
+  },
+  "cities": [
+   "Dijon",
+   "Autun",
+   "Auxerre",
+   "Chalon",
+   "Moulins",
+   "Nevers"
+  ]
+ },
+ {
+  "id": "fra_12",
+  "name": "Bourges Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   214,
+   215,
+   216,
+   227,
+   239
+  ],
+  "center": 216,
+  "slots": 3,
+  "civ": 1,
+  "mil": 2,
+  "infra": 2,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Bourges",
+   "Châteauroux",
+   "Guéret"
+  ]
+ },
+ {
+  "id": "fra_13",
+  "name": "Poitiers Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   212,
+   213,
+   225,
+   226,
+   253
+  ],
+  "center": 213,
+  "slots": 4,
+  "civ": 0,
+  "mil": 0,
+  "infra": 2,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Poitiers",
+   "Angoulême",
+   "La Roche-sur-Yon",
+   "Niort"
+  ]
+ },
+ {
+  "id": "fra_14",
+  "name": "Clermont-Ferrand Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   228,
+   229,
+   240,
+   241,
+   256,
+   257,
+   267
+  ],
+  "center": 257,
+  "slots": 4,
+  "civ": 2,
+  "mil": 1,
+  "infra": 3,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Clermont-Ferrand",
+   "Aurillac",
+   "Montluçon",
+   "Vichy"
+  ]
+ },
+ {
+  "id": "fra_15",
+  "name": "Lyon Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   230,
+   231,
+   232,
+   242,
+   258,
+   259,
+   276
+  ],
+  "center": 242,
+  "slots": 6,
+  "civ": 6,
+  "mil": 6,
+  "infra": 2,
+  "climate": "continental",
+  "res": {
+   "steel": 1,
+   "coal": 1
+  },
+  "cities": [
+   "Lyon",
+   "Saint-Étienne",
+   "Le Puy",
+   "Lons-le-Saunier",
+   "Mâcon"
+  ]
+ },
+ {
+  "id": "fra_16",
+  "name": "Nice Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   243,
+   245,
+   270,
+   278,
+   291
+  ],
+  "center": 291,
+  "slots": 4,
+  "civ": 0,
+  "mil": 0,
+  "infra": 1,
+  "climate": "mediterranean",
+  "res": {},
+  "cities": [
+   "Nice",
+   "Annecy",
+   "Gap"
+  ]
+ },
+ {
+  "id": "fra_17",
+  "name": "Limoges Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   237,
+   238,
+   254,
+   255,
+   264,
+   265,
+   266,
+   273
+  ],
+  "center": 238,
+  "slots": 4,
+  "civ": 0,
+  "mil": 0,
+  "infra": 2,
+  "climate": "continental",
+  "res": {
+   "tungsten": 1
+  },
+  "cities": [
+   "Limoges",
+   "Agen",
+   "Brive",
+   "Cahors",
+   "Périgueux"
+  ]
+ },
+ {
+  "id": "fra_18",
+  "name": "Grenoble Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   260,
+   261,
+   269
+  ],
+  "center": 261,
+  "slots": 4,
+  "civ": 0,
+  "mil": 0,
+  "infra": 2,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Grenoble",
+   "Valence"
+  ]
+ },
+ {
+  "id": "fra_19",
+  "name": "Bordeaux Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   252,
+   263,
+   272
+  ],
+  "center": 252,
+  "slots": 5,
+  "civ": 2,
+  "mil": 1,
+  "infra": 3,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Bordeaux",
+   "Mont-de-Marsan"
+  ]
+ },
+ {
+  "id": "fra_20",
+  "name": "Montpellier Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   268,
+   274,
+   275,
+   285,
+   286,
+   287,
+   288
+  ],
+  "center": 287,
+  "slots": 4,
+  "civ": 0,
+  "mil": 0,
+  "infra": 3,
+  "climate": "mediterranean",
+  "res": {},
+  "cities": [
+   "Montpellier",
+   "Albi",
+   "Mende",
+   "Nîmes",
+   "Rodez"
+  ]
+ },
+ {
+  "id": "fra_21",
+  "name": "Marseille Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   277,
+   289,
+   290,
+   300,
+   301
+  ],
+  "center": 300,
+  "slots": 6,
+  "civ": 3,
+  "mil": 1,
+  "infra": 2,
+  "climate": "mediterranean",
+  "res": {},
+  "cities": [
+   "Marseille",
+   "Toulon",
+   "Avignon",
+   "Digne"
+  ]
+ },
+ {
+  "id": "fra_22",
+  "name": "Toulouse Bölgesi",
+  "country": "FRA",
+  "provinces": [
+   280,
+   281,
+   282,
+   283,
+   284,
+   296,
+   297,
+   298,
+   299,
+   306,
+   308,
+   309,
+   310,
+   311
+  ],
+  "center": 284,
+  "slots": 5,
+  "civ": 2,
+  "mil": 2,
+  "infra": 2,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Toulouse",
+   "Auch",
+   "Bayonne",
+   "Carcassonne",
+   "Foix",
+   "Pau",
+   "Perpignan",
+   "Tarbes"
+  ]
+ },
+ {
+  "id": "ger_1",
+  "name": "Bremen Bölgesi",
+  "country": "GER",
+  "provinces": [
+   1,
+   2,
+   12,
+   13,
+   14,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "center": 27,
+  "slots": 5,
+  "civ": 4,
+  "mil": 3,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Bremen",
+   "Emden",
+   "Lingen",
+   "Oldenburg",
+   "Osnabrück",
+   "Rheine",
+   "Wilhelmshaven"
+  ]
+ },
+ {
+  "id": "ger_2",
+  "name": "Hamburg Bölgesi",
+  "country": "GER",
+  "provinces": [
+   3,
+   4,
+   5,
+   6,
+   15,
+   16,
+   17,
+   18,
+   19,
+   28,
+   41,
+   42
+  ],
+  "center": 5,
+  "slots": 8,
+  "civ": 13,
+  "mil": 7,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "steel": 2
+  },
+  "cities": [
+   "Hamburg",
+   "Hannover",
+   "Braunschweig",
+   "Celle",
+   "Cuxhaven",
+   "Lüneburg"
+  ]
+ },
+ {
+  "id": "ger_3",
+  "name": "Bielefeld Bölgesi",
+  "country": "GER",
+  "provinces": [
+   37,
+   38,
+   39,
+   40,
+   50,
+   51,
+   52,
+   68
+  ],
+  "center": 39,
+  "slots": 6,
+  "civ": 6,
+  "mil": 4,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "coal": 5
+  },
+  "cities": [
+   "Bielefeld",
+   "Dortmund",
+   "Münster",
+   "Minden",
+   "Paderborn"
+  ]
+ },
+ {
+  "id": "ger_4",
+  "name": "Ruhr Bölgesi",
+  "country": "GER",
+  "provinces": [
+   35,
+   49,
+   65,
+   66,
+   67,
+   84,
+   86
+  ],
+  "center": 49,
+  "slots": 8,
+  "civ": 16,
+  "mil": 10,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "steel": 4
+  },
+  "cities": [
+   "Essen",
+   "Köln",
+   "Aachen",
+   "Bonn",
+   "Kleve",
+   "Mönchengladbach"
+  ]
+ },
+ {
+  "id": "ger_5",
+  "name": "Reich Merkezi Bölgesi",
+  "country": "GER",
+  "provinces": [
+   53,
+   54,
+   69,
+   70,
+   71,
+   72,
+   87,
+   88,
+   103,
+   104,
+   105,
+   106,
+   125
+  ],
+  "center": 54,
+  "slots": 11,
+  "civ": 28,
+  "mil": 18,
+  "infra": 4,
+  "climate": "continental",
+  "res": {
+   "steel": 1
+  },
+  "cities": [
+   "Berlin",
+   "Frankfurt",
+   "Kassel",
+   "Koblenz",
+   "Mainz",
+   "Fulda",
+   "Gießen",
+   "Marburg",
+   "Siegen"
+  ]
+ },
+ {
+  "id": "ger_6",
+  "name": "Würzburg Bölgesi",
+  "country": "GER",
+  "provinces": [
+   89,
+   107,
+   108,
+   109
+  ],
+  "center": 108,
+  "slots": 4,
+  "civ": 1,
+  "mil": 0,
+  "infra": 4,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Würzburg",
+   "Aschaffenburg",
+   "Eisenach",
+   "Schweinfurt"
+  ]
+ },
+ {
+  "id": "ger_7",
+  "name": "Mannheim Bölgesi",
+  "country": "GER",
+  "provinces": [
+   85,
+   100,
+   101,
+   102,
+   122,
+   123,
+   124,
+   145,
+   146
+  ],
+  "center": 146,
+  "slots": 6,
+  "civ": 6,
+  "mil": 4,
+  "infra": 3,
+  "climate": "continental",
+  "res": {
+   "coal": 2
+  },
+  "cities": [
+   "Mannheim",
+   "Saarbrücken",
+   "Trier",
+   "Kaiserslautern",
+   "Prüm"
+  ],
+  "fort": 3
+ },
+ {
+  "id": "ger_8",
+  "name": "Stuttgart Bölgesi",
+  "country": "GER",
+  "provinces": [
+   126,
+   148,
+   149,
+   172,
+   188,
+   189
+  ],
+  "center": 148,
+  "slots": 5,
+  "civ": 5,
+  "mil": 3,
+  "infra": 4,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Stuttgart",
+   "Ulm"
+  ]
+ },
+ {
+  "id": "ger_9",
+  "name": "Freiburg Bölgesi",
+  "country": "GER",
+  "provinces": [
+   147,
+   170,
+   171,
+   187,
+   204,
+   207
+  ],
+  "center": 187,
+  "slots": 5,
+  "civ": 2,
+  "mil": 1,
+  "infra": 3,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Freiburg",
+   "Karlsruhe",
+   "Baden-Baden",
+   "Konstanz",
+   "Lörrach",
+   "Offenburg"
+  ],
+  "fort": 3
+ },
+ {
+  "id": "ger_10",
+  "name": "ger_10 Bölgesi",
+  "country": "GER",
+  "provinces": [
+   150,
+   173,
+   210
+  ],
+  "center": 173,
+  "slots": 2,
+  "civ": 0,
+  "mil": 0,
+  "infra": 3,
+  "climate": "continental",
+  "res": {},
+  "cities": []
+ },
+ {
+  "id": "ger_11",
+  "name": "ger_11 Bölgesi",
+  "country": "GER",
+  "provinces": [
+   208,
+   209,
+   211,
+   224,
+   235,
+   236,
+   250
+  ],
+  "center": 224,
+  "slots": 2,
+  "civ": 0,
+  "mil": 0,
+  "infra": 2,
+  "climate": "continental",
+  "res": {},
+  "cities": []
+ },
+ {
+  "id": "lux_1",
+  "name": "Lüksemburg",
+  "country": "LUX",
+  "provinces": [
+   120
+  ],
+  "center": 120,
+  "slots": 4,
+  "civ": 1,
+  "mil": 2,
+  "infra": 4,
+  "climate": "continental",
+  "res": {},
+  "cities": [
+   "Lüksemburg"
+  ]
+ },
+ {
+  "id": "ned_1",
+  "name": "Groningen Bölgesi",
+  "country": "NED",
+  "provinces": [
+   8,
+   9,
+   10,
+   11,
+   21,
+   22,
+   33,
+   34,
+   36
+  ],
+  "center": 11,
+  "slots": 4,
+  "civ": 0,
+  "mil": 0,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Groningen",
+   "Apeldoorn",
+   "Assen",
+   "Enschede",
+   "Leeuwarden",
+   "Zwolle"
+  ]
+ },
+ {
+  "id": "ned_2",
+  "name": "Kuzey Hollanda Bölgesi",
+  "country": "NED",
+  "provinces": [
+   7,
+   20,
+   29,
+   30,
+   31
+  ],
+  "center": 31,
+  "slots": 10,
+  "civ": 7,
+  "mil": 1,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {},
+  "cities": [
+   "Amsterdam",
+   "Lahey",
+   "Rotterdam",
+   "Den Helder",
+   "Haarlem"
+  ]
+ },
+ {
+  "id": "ned_3",
+  "name": "Arnhem Bölgesi",
+  "country": "NED",
+  "provinces": [
+   32,
+   43,
+   45,
+   46,
+   47,
+   48,
+   63,
+   64
+  ],
+  "center": 32,
+  "slots": 6,
+  "civ": 2,
+  "mil": 1,
+  "infra": 4,
+  "climate": "atlantic",
+  "res": {
+   "coal": 1
+  },
+  "cities": [
+   "Arnhem",
+   "Eindhoven",
+   "Maastricht",
+   "Breda",
+   "Middelburg",
+   "Venlo"
+  ]
+ }
+]

@@ -1,0 +1,184 @@
+{
+ "REP": [
+  {
+   "id": "rep_milis",
+   "name": "Halk Milisleri Örgütleniyor",
+   "days": 8,
+   "req": [],
+   "desc": "Milisler merkezileşiyor: +40 bin insan gücü, +15 teçhizat.",
+   "effects": [
+    {"t": "manpower", "side": "SELF", "v": 40},
+    {"t": "equipment", "side": "SELF", "v": 15}
+   ]
+  },
+  {
+   "id": "rep_endustri",
+   "name": "Savaş Endüstrisi Komisyonu",
+   "days": 14,
+   "req": ["rep_milis"],
+   "desc": "Fabrikalar savaş üretimine geçiyor: +40 teçhizat, +30 SG.",
+   "effects": [
+    {"t": "equipment", "side": "SELF", "v": 40},
+    {"t": "pp", "side": "SELF", "v": 30}
+   ]
+  },
+  {
+   "id": "rep_guardia",
+   "name": "Asalto Birlikleri Yeniden Düzenleniyor",
+   "days": 10,
+   "req": ["rep_milis"],
+   "desc": "Sivil Muhafız eğitilebilir olur, tüm birliklere +3 moral.",
+   "effects": [
+    {"t": "unlock", "side": "SELF", "tpl": "guardia"},
+    {"t": "moral", "side": "SELF", "v": 3}
+   ]
+  },
+  {
+   "id": "rep_intl",
+   "name": "Enternasyonal Tugayları Daveti",
+   "days": 12,
+   "req": ["rep_milis"],
+   "desc": "Gönüllü tugaylar eğitilebilir olur, +30 bin insan gücü.",
+   "effects": [
+    {"t": "unlock", "side": "SELF", "tpl": "intl"},
+    {"t": "manpower", "side": "SELF", "v": 30}
+   ]
+  },
+  {
+   "id": "rep_tahliye",
+   "name": "Sanayi Tahliyesi (Doğu)",
+   "days": 16,
+   "req": ["rep_endustri"],
+   "desc": "Katalonya'da +1 altyapı, +1 sivil fabrika, +30 teçhizat.",
+   "effects": [
+    {"t": "state_build", "side": "SELF", "state": "esp_17", "k": "infra", "v": 1},
+    {"t": "state_build", "side": "SELF", "state": "esp_17", "k": "civ", "v": 1},
+    {"t": "equipment", "side": "SELF", "v": 30}
+   ]
+  },
+  {
+   "id": "rep_hava",
+   "name": "Cumhuriyet Hava Kuvvetleri",
+   "days": 14,
+   "req": ["rep_endustri"],
+   "desc": "+1 hava kanadı, +20 SG.",
+   "effects": [
+    {"t": "air", "side": "SELF", "v": 1},
+    {"t": "pp", "side": "SELF", "v": 20}
+   ]
+  },
+  {
+   "id": "rep_doktrin",
+   "name": "Halk Ordusu Doktrini",
+   "days": 15,
+   "req": ["rep_intl"],
+   "desc": "Doktrin +1 seviye, tüm birliklere +5 moral.",
+   "effects": [
+    {"t": "tech", "side": "SELF", "branch": "doc", "v": 1},
+    {"t": "moral", "side": "SELF", "v": 5}
+   ]
+  },
+  {
+   "id": "rep_madrid",
+   "name": "Madrid Savunma Hattı",
+   "days": 12,
+   "req": ["rep_doktrin"],
+   "desc": "Madrid'de +1 tahkimat, +50 bin insan gücü.",
+   "effects": [
+    {"t": "state_build", "side": "SELF", "state": "esp_22", "k": "fort", "v": 1},
+    {"t": "manpower", "side": "SELF", "v": 50}
+   ]
+  }
+ ],
+ "NAC": [
+  {
+   "id": "nac_birlik",
+   "name": "Komuta Birliği",
+   "days": 8,
+   "req": [],
+   "desc": "Cunta sıkı disiplin getiriyor: +40 SG, +3 moral.",
+   "effects": [
+    {"t": "pp", "side": "SELF", "v": 40},
+    {"t": "moral", "side": "SELF", "v": 3}
+   ]
+  },
+  {
+   "id": "nac_falange",
+   "name": "Falanj Seferberliği",
+   "days": 10,
+   "req": ["nac_birlik"],
+   "desc": "Gönüllü akını: +50 bin insan gücü, +3 moral.",
+   "effects": [
+    {"t": "manpower", "side": "SELF", "v": 50},
+    {"t": "moral", "side": "SELF", "v": 3}
+   ]
+  },
+  {
+   "id": "nac_alman",
+   "name": "Almanya ile Temaslar",
+   "days": 12,
+   "req": ["nac_birlik"],
+   "desc": "Berlin'den kredi ve mühimmat: +35 teçhizat, +20 SG.",
+   "effects": [
+    {"t": "equipment", "side": "SELF", "v": 35},
+    {"t": "pp", "side": "SELF", "v": 20}
+   ]
+  },
+  {
+   "id": "nac_afrika",
+   "name": "Afrika Ordusu Boğaz'da",
+   "days": 12,
+   "req": ["nac_birlik"],
+   "desc": "Sevilla'ya 1 Lejyon taburu çıkar, +30 bin insan gücü.",
+   "effects": [
+    {"t": "spawn", "side": "SELF", "city": "Sevilla", "tpl": "legion", "n": 1},
+    {"t": "manpower", "side": "SELF", "v": 30}
+   ]
+  },
+  {
+   "id": "nac_endustri",
+   "name": "Kuzey Sanayi Seferberliği",
+   "days": 14,
+   "req": ["nac_alman"],
+   "desc": "Burgos'ta +1 sivil fabrika, +30 teçhizat.",
+   "effects": [
+    {"t": "state_build", "side": "SELF", "state": "esp_13", "k": "civ", "v": 1},
+    {"t": "equipment", "side": "SELF", "v": 30}
+   ]
+  },
+  {
+   "id": "nac_hava",
+   "name": "Condor Lejyonu",
+   "days": 14,
+   "req": ["nac_alman"],
+   "desc": "+1 hava kanadı, +15 teçhizat.",
+   "effects": [
+    {"t": "air", "side": "SELF", "v": 1},
+    {"t": "equipment", "side": "SELF", "v": 15}
+   ]
+  },
+  {
+   "id": "nac_doktrin",
+   "name": "Milliyetçi Savaş Doktrini",
+   "days": 15,
+   "req": ["nac_afrika"],
+   "desc": "Doktrin +1 seviye, tüm birliklere +5 moral.",
+   "effects": [
+    {"t": "tech", "side": "SELF", "branch": "doc", "v": 1},
+    {"t": "moral", "side": "SELF", "v": 5}
+   ]
+  },
+  {
+   "id": "nac_kuzey",
+   "name": "Kuzey Yürüyüşü",
+   "days": 12,
+   "req": ["nac_doktrin"],
+   "desc": "Kısmi seferberlik +30 SG ve +40 bin insan gücü.",
+   "effects": [
+    {"t": "conscription", "side": "SELF", "v": 1},
+    {"t": "pp", "side": "SELF", "v": 30},
+    {"t": "manpower", "side": "SELF", "v": 40}
+   ]
+  }
+ ]
+}

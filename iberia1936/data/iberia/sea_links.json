@@ -1,0 +1,166 @@
+{
+ "regions": {
+  "strait": {
+   "name": "Cebelitarık Boğazı",
+   "control": "REP"
+  },
+  "alboran": {
+   "name": "Alborán Denizi",
+   "control": "REP"
+  },
+  "balearic": {
+   "name": "Balear Denizi",
+   "control": "REP"
+  },
+  "biscay": {
+   "name": "Kantabri Denizi",
+   "control": ""
+  }
+ },
+ "links": [
+  {
+   "region": "strait",
+   "a": "Ceuta",
+   "b": "Algeciras",
+   "hours": 3
+  },
+  {
+   "region": "strait",
+   "a": "Ceuta",
+   "b": "Cádiz",
+   "hours": 8
+  },
+  {
+   "region": "strait",
+   "a": "Tetuán",
+   "b": "Algeciras",
+   "hours": 5
+  },
+  {
+   "region": "strait",
+   "a": "Larache",
+   "b": "Cádiz",
+   "hours": 12
+  },
+  {
+   "region": "alboran",
+   "a": "Ceuta",
+   "b": "Málaga",
+   "hours": 10
+  },
+  {
+   "region": "alboran",
+   "a": "Tetuán",
+   "b": "Málaga",
+   "hours": 10
+  },
+  {
+   "region": "alboran",
+   "a": "Melilla",
+   "b": "Málaga",
+   "hours": 20
+  },
+  {
+   "region": "alboran",
+   "a": "Melilla",
+   "b": "Almería",
+   "hours": 14
+  },
+  {
+   "region": "balearic",
+   "a": "Palma",
+   "b": "Valencia",
+   "hours": 14
+  },
+  {
+   "region": "balearic",
+   "a": "Palma",
+   "b": "Barcelona",
+   "hours": 14
+  },
+  {
+   "region": "balearic",
+   "a": "Palma",
+   "b": "Alicante",
+   "hours": 16
+  },
+  {
+   "region": "balearic",
+   "a": "Palma",
+   "b": "Tarragona",
+   "hours": 14
+  },
+  {
+   "region": "balearic",
+   "a": "Mahón",
+   "b": "Barcelona",
+   "hours": 18
+  },
+  {
+   "region": "balearic",
+   "a": "Mahón",
+   "b": "Palma",
+   "hours": 8
+  },
+  {
+   "region": "balearic",
+   "a": "Ibiza",
+   "b": "Valencia",
+   "hours": 10
+  },
+  {
+   "region": "balearic",
+   "a": "Ibiza",
+   "b": "Alicante",
+   "hours": 8
+  },
+  {
+   "region": "balearic",
+   "a": "Ibiza",
+   "b": "Palma",
+   "hours": 6
+  },
+  {
+   "region": "biscay",
+   "a": "Santander",
+   "b": "Bilbao",
+   "hours": 4
+  },
+  {
+   "region": "biscay",
+   "a": "Bilbao",
+   "b": "San Sebastián",
+   "hours": 3
+  },
+  {
+   "region": "biscay",
+   "a": "San Sebastián",
+   "b": "Santander",
+   "hours": 6
+  },
+  {
+   "region": "biscay",
+   "a": "Santander",
+   "b": "Oviedo",
+   "hours": 5
+  },
+  {
+   "region": "biscay",
+   "a": "Oviedo",
+   "b": "A Coruña",
+   "hours": 10
+  },
+  {
+   "region": "biscay",
+   "a": "Santander",
+   "b": "A Coruña",
+   "hours": 14
+  },
+  {
+   "region": "alboran",
+   "a": "Melilla",
+   "b": "Murcia",
+   "hours": 22
+  }
+ ]
+}

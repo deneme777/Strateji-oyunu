@@ -1,0 +1,348 @@
+{
+ "REP": [
+  {
+   "id": "f_mob",
+   "name": "Seferberlik Planı",
+   "days": 8,
+   "req": [],
+   "desc": "Yedekler çağrıldı: +60 bin insan gücü, +20 teçhizat.",
+   "effects": [
+    {
+     "t": "manpower",
+     "side": "SELF",
+     "v": 60
+    },
+    {
+     "t": "equipment",
+     "side": "SELF",
+     "v": 20
+    }
+   ]
+  },
+  {
+   "id": "f_ind",
+   "name": "Savaş Sanayisi Programı",
+   "days": 14,
+   "req": [
+    "f_mob"
+   ],
+   "desc": "Fabrikalar savaş üretimine geçiyor: +40 teçhizat, +30 SG.",
+   "effects": [
+    {
+     "t": "equipment",
+     "side": "SELF",
+     "v": 40
+    },
+    {
+     "t": "pp",
+     "side": "SELF",
+     "v": 30
+    }
+   ]
+  },
+  {
+   "id": "f_dcr",
+   "name": "Zırhlı Tümenler (DCR/DLM)",
+   "days": 14,
+   "req": [
+    "f_mob"
+   ],
+   "desc": "Zırh üretimi hızlanır: +10 zırh teçhizatı, Zırh araştırması +1.",
+   "effects": [
+    {
+     "t": "eq",
+     "side": "SELF",
+     "item": "tank",
+     "v": 10
+    },
+    {
+     "t": "tech",
+     "side": "SELF",
+     "branch": "arm",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "id": "f_maginot",
+   "name": "Maginot Hattı Garnizonları",
+   "days": 10,
+   "req": [
+    "f_mob"
+   ],
+   "desc": "Lorraine ve Alsace'ta +1 tahkimat, +3 moral.",
+   "effects": [
+    {
+     "t": "state_build",
+     "side": "SELF",
+     "state": "fra_5",
+     "k": "fort",
+     "v": 1
+    },
+    {
+     "t": "state_build",
+     "side": "SELF",
+     "state": "fra_5",
+     "k": "fort",
+     "v": 1
+    },
+    {
+     "t": "moral",
+     "side": "SELF",
+     "v": 3
+    }
+   ]
+  },
+  {
+   "id": "f_uk",
+   "name": "İngiltere ile Ortak Karargâh",
+   "days": 12,
+   "req": [
+    "f_mob"
+   ],
+   "desc": "Gort ile eşgüdüm: +25 SG ve Cherbourg'a 1 İngiliz tümeni.",
+   "effects": [
+    {
+     "t": "pp",
+     "side": "SELF",
+     "v": 25
+    },
+    {
+     "t": "spawn",
+     "side": "SELF",
+     "city": "Cherbourg",
+     "tpl": "bef_inf",
+     "n": 1,
+     "tags": [
+      "BEF"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f_air",
+   "name": "Armée de l'Air Modernizasyonu",
+   "days": 14,
+   "req": [
+    "f_ind"
+   ],
+   "desc": "+1 hava kanadı, +10 avcı teçhizatı.",
+   "effects": [
+    {
+     "t": "air",
+     "side": "SELF",
+     "v": 1
+    },
+    {
+     "t": "eq",
+     "side": "SELF",
+     "item": "fighter",
+     "v": 10
+    }
+   ]
+  },
+  {
+   "id": "f_doc",
+   "name": "Hareketli Savunma Doktrini",
+   "days": 16,
+   "req": [
+    "f_dcr"
+   ],
+   "desc": "Doktrin +1, +4 moral.",
+   "effects": [
+    {
+     "t": "tech",
+     "side": "SELF",
+     "branch": "doc",
+     "v": 1
+    },
+    {
+     "t": "moral",
+     "side": "SELF",
+     "v": 4
+    }
+   ]
+  }
+ ],
+ "NAC": [
+  {
+   "id": "g_mob",
+   "name": "Savaş Ekonomisi",
+   "days": 8,
+   "req": [],
+   "desc": "Dört Yıllık Plan ve savaş üretimi: +30 SG, +20 teçhizat.",
+   "effects": [
+    {
+     "t": "pp",
+     "side": "SELF",
+     "v": 30
+    },
+    {
+     "t": "equipment",
+     "side": "SELF",
+     "v": 20
+    }
+   ]
+  },
+  {
+   "id": "g_panzer",
+   "name": "Panzer Programı",
+   "days": 12,
+   "req": [
+    "g_mob"
+   ],
+   "desc": "+10 zırh teçhizatı, Zırh araştırması +1.",
+   "effects": [
+    {
+     "t": "eq",
+     "side": "SELF",
+     "item": "tank",
+     "v": 10
+    },
+    {
+     "t": "tech",
+     "side": "SELF",
+     "branch": "arm",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "id": "g_sichel",
+   "name": "Sichelschnitt (Orak Darbesi) Planı",
+   "days": 10,
+   "req": [
+    "g_mob"
+   ],
+   "desc": "Ardennes'ten Sedan'a ana darbe planı: +5 moral, +20 SG.",
+   "effects": [
+    {
+     "t": "moral",
+     "side": "SELF",
+     "v": 5
+    },
+    {
+     "t": "pp",
+     "side": "SELF",
+     "v": 20
+    }
+   ]
+  },
+  {
+   "id": "g_luft",
+   "name": "Luftwaffe Genişletmesi",
+   "days": 14,
+   "req": [
+    "g_mob"
+   ],
+   "desc": "+1 hava kanadı, +10 avcı, +6 yakın destek teçhizatı.",
+   "effects": [
+    {
+     "t": "air",
+     "side": "SELF",
+     "v": 1
+    },
+    {
+     "t": "eq",
+     "side": "SELF",
+     "item": "fighter",
+     "v": 10
+    },
+    {
+     "t": "eq",
+     "side": "SELF",
+     "item": "cas",
+     "v": 6
+    }
+   ]
+  },
+  {
+   "id": "g_art",
+   "name": "Kuşatma Topçusu (Maginot)",
+   "days": 12,
+   "req": [
+    "g_mob"
+   ],
+   "desc": "+12 topçu teçhizatı, Topçu araştırması +1.",
+   "effects": [
+    {
+     "t": "eq",
+     "side": "SELF",
+     "item": "art",
+     "v": 12
+    },
+    {
+     "t": "tech",
+     "side": "SELF",
+     "branch": "art",
+     "v": 1
+    }
+   ]
+  },
+  {
+   "id": "g_mot",
+   "name": "Motorizasyon",
+   "days": 12,
+   "req": [
+    "g_panzer"
+   ],
+   "desc": "Piyade araştırması +1, +40 bin insan gücü.",
+   "effects": [
+    {
+     "t": "tech",
+     "side": "SELF",
+     "branch": "inf",
+     "v": 1
+    },
+    {
+     "t": "manpower",
+     "side": "SELF",
+     "v": 40
+    }
+   ]
+  },
+  {
+   "id": "g_doc",
+   "name": "Blitzkrieg Doktrini",
+   "days": 15,
+   "req": [
+    "g_panzer"
+   ],
+   "desc": "Doktrin +1, +5 moral.",
+   "effects": [
+    {
+     "t": "tech",
+     "side": "SELF",
+     "branch": "doc",
+     "v": 1
+    },
+    {
+     "t": "moral",
+     "side": "SELF",
+     "v": 5
+    }
+   ]
+  },
+  {
+   "id": "g_ss",
+   "name": "SS-Verfügungstruppe Genişlemesi",
+   "days": 12,
+   "req": [
+    "g_mob"
+   ],
+   "desc": "SS motorlu tümeni eğitilebilir, +30 bin insan gücü.",
+   "effects": [
+    {
+     "t": "unlock",
+     "side": "SELF",
+     "tpl": "ss_vt"
+    },
+    {
+     "t": "manpower",
+     "side": "SELF",
+     "v": 30
+    }
+   ]
+  }
+ ]
+}

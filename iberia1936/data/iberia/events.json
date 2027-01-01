@@ -1,0 +1,799 @@
+[
+ {
+  "id": "start",
+  "date": "1936-07-18",
+  "side": "ALL",
+  "title": "Alzamiento — İç Savaş Başlıyor",
+  "text": "Ordunun bir kısmı Cumhuriyet'e karşı ayaklandı. Fas'ta ve yarımadanın birçok yerinde garnizonlar taraf seçti. Şehirler ve eyalet merkezleri ikmal için hayati: hatları tutun, kuşatılmayın.",
+  "options": [
+   {
+    "text": "Başla",
+    "effects": []
+   }
+  ]
+ },
+ {
+  "id": "airlift",
+  "date": "1936-07-25",
+  "side": "NAC",
+  "title": "Boğaz Hava Köprüsü",
+  "text": "Donanma Cumhuriyetçilerde kaldı; Afrika Ordusu'nu denizden geçirmek tehlikeli. Alman nakliye uçaklarıyla bir hava köprüsü kurulabilir.",
+  "options": [
+   {
+    "text": "Afrika Ordusu'nu Sevilla'ya hava ile geçir (+5 moral)",
+    "effects": [
+     {
+      "t": "teleport_tag",
+      "tag": "africa",
+      "city": "Sevilla"
+     },
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 5
+     },
+     {
+      "t": "log",
+      "text": "Afrika Ordusu Boğaz'ı geçti."
+     }
+    ]
+   },
+   {
+    "text": "Şimdilik bekle",
+    "effects": []
+   }
+  ]
+ },
+ {
+  "id": "axis_aid",
+  "date": "1936-08-20",
+  "side": "NAC",
+  "title": "Alman ve İtalyan Yardımı",
+  "text": "Berlin ve Roma silah ve uçak sevkiyatı gönderiyor.",
+  "options": [
+   {
+    "text": "Teşekkürle kabul et (+30 teçhizat, Lejyon eğitilebilir) + uçak/topçu/zırh",
+    "effects": [
+     {
+      "t": "equipment",
+      "side": "NAC",
+      "v": 30
+     },
+     {
+      "t": "unlock",
+      "side": "NAC",
+      "tpl": "legion"
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "fighter",
+      "v": 10
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "bomber",
+      "v": 6
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "art",
+      "v": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "franco",
+  "date": "1936-10-01",
+  "side": "NAC",
+  "title": "Franco Başkomutan",
+  "text": "Generaller Franco'yu Generalísimo ilan etti. Komuta birliği morali yükseltiyor.",
+  "options": [
+   {
+    "text": "Tamam (+8 moral)",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "soviet_aid",
+  "date": "1936-10-20",
+  "side": "REP",
+  "title": "Sovyet Yardımı",
+  "text": "Odessa'dan gelen gemiler tank ve silah getirdi.",
+  "options": [
+   {
+    "text": "Kabul et (+35 teçhizat, Zırh Taburu, 1 tank Madrid'de) + uçak/topçu/zırh",
+    "effects": [
+     {
+      "t": "equipment",
+      "side": "REP",
+      "v": 35
+     },
+     {
+      "t": "unlock",
+      "side": "REP",
+      "tpl": "tank"
+     },
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "tank",
+      "city": "Madrid",
+      "n": 1
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "fighter",
+      "v": 20
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "bomber",
+      "v": 12
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "cas",
+      "v": 8
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "tank",
+      "v": 12
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "art",
+      "v": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "intl_brigades",
+  "date": "1936-11-08",
+  "side": "REP",
+  "title": "Enternasyonal Tugaylar",
+  "text": "Gönüllüler Madrid'e ulaştı.",
+  "options": [
+   {
+    "text": "Madrid'e sevk et (+2 tugay, +5 moral) + uçak/topçu/zırh",
+    "effects": [
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "intl",
+      "city": "Madrid",
+      "n": 2
+     },
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": 5
+     },
+     {
+      "t": "unlock",
+      "side": "REP",
+      "tpl": "intl"
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "art",
+      "v": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "condor",
+  "date": "1936-11-15",
+  "side": "NAC",
+  "title": "Condor Lejyonu",
+  "text": "Alman hava ve zırh desteği geldi.",
+  "options": [
+   {
+    "text": "Kabul et (+20 teçhizat, +3 moral) + uçak/topçu/zırh",
+    "effects": [
+     {
+      "t": "equipment",
+      "side": "NAC",
+      "v": 20
+     },
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 3
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "fighter",
+      "v": 8
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "cas",
+      "v": 8
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "bomber",
+      "v": 6
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "art",
+      "v": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ctv",
+  "date": "1937-02-01",
+  "side": "NAC",
+  "title": "İtalyan CTV Geldi",
+  "text": "İtalyan gönüllü kolordusu Sevilla'da.",
+  "options": [
+   {
+    "text": "Cepheye sür (+3 İtalyan CTV) + uçak/topçu/zırh",
+    "effects": [
+     {
+      "t": "spawn",
+      "side": "NAC",
+      "tpl": "ctv",
+      "city": "Sevilla",
+      "n": 3
+     },
+     {
+      "t": "unlock",
+      "side": "NAC",
+      "tpl": "ctv"
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "tank",
+      "v": 6
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "art",
+      "v": 6
+     },
+     {
+      "t": "eq",
+      "side": "NAC",
+      "item": "fighter",
+      "v": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "popular_army",
+  "date": "1937-03-01",
+  "side": "REP",
+  "title": "Halk Ordusu",
+  "text": "Milisler düzenli ordu yapısına dönüştürülüyor.",
+  "options": [
+   {
+    "text": "Milisleri Karma Tugay'a dönüştür (+5 moral)",
+    "effects": [
+     {
+      "t": "convert",
+      "side": "REP",
+      "src": "milicia",
+      "dst": "brigada_mixta"
+     },
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": 5
+     }
+    ]
+   },
+   {
+    "text": "Milis yapısını koru",
+    "effects": []
+   }
+  ]
+ },
+ {
+  "id": "mob_nac1",
+  "date": "1936-08-02",
+  "side": "NAC",
+  "silent": true,
+  "title": "Falanj ve Requeté seferberliği: +5 birlik",
+  "text": "",
+  "options": [
+   {
+    "text": "",
+    "effects": [
+     {
+      "t": "spawn",
+      "side": "NAC",
+      "tpl": "falange",
+      "city": "Burgos",
+      "n": 2
+     },
+     {
+      "t": "spawn",
+      "side": "NAC",
+      "tpl": "requete",
+      "city": "Pamplona",
+      "n": 2
+     },
+     {
+      "t": "spawn",
+      "side": "NAC",
+      "tpl": "falange",
+      "city": "Valladolid",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mob_rep1",
+  "date": "1936-08-05",
+  "side": "REP",
+  "silent": true,
+  "title": "Halk milisleri seferberliği: +6 birlik",
+  "text": "",
+  "options": [
+   {
+    "text": "",
+    "effects": [
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "milicia",
+      "city": "Madrid",
+      "n": 2
+     },
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "milicia",
+      "city": "Valencia",
+      "n": 1
+     },
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "milicia",
+      "city": "Albacete",
+      "n": 1
+     },
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "milicia",
+      "city": "Barcelona",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mob_nac2",
+  "date": "1936-11-20",
+  "side": "NAC",
+  "silent": true,
+  "title": "Yeni askerlik sınıfı çağrıldı: +6 birlik",
+  "text": "",
+  "options": [
+   {
+    "text": "",
+    "effects": [
+     {
+      "t": "spawn",
+      "side": "NAC",
+      "tpl": "regular",
+      "city": "Burgos",
+      "n": 2
+     },
+     {
+      "t": "spawn",
+      "side": "NAC",
+      "tpl": "regular",
+      "city": "Sevilla",
+      "n": 2
+     },
+     {
+      "t": "spawn",
+      "side": "NAC",
+      "tpl": "regular",
+      "city": "Zaragoza",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mob_rep2",
+  "date": "1936-12-10",
+  "side": "REP",
+  "silent": true,
+  "title": "Karma Tugaylar oluşturuldu: +6 birlik",
+  "text": "",
+  "options": [
+   {
+    "text": "",
+    "effects": [
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "brigada_mixta",
+      "city": "Madrid",
+      "n": 2
+     },
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "brigada_mixta",
+      "city": "Valencia",
+      "n": 2
+     },
+     {
+      "t": "spawn",
+      "side": "REP",
+      "tpl": "brigada_mixta",
+      "city": "Barcelona",
+      "n": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "badajoz",
+  "date": "1936-08-15",
+  "side": "NAC",
+  "title": "Badajoz Düştü",
+  "text": "Afrika Ordusu Badajoz'u aldı; kuzey ve güney Milliyetçi bölgeleri birleşti.",
+  "options": [
+   {
+    "text": "Devam (+4 moral; Cumhuriyetçilerde −3)",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 4
+     },
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": -3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alcazar_relief",
+  "date": "1936-09-27",
+  "side": "NAC",
+  "title": "Toledo Alcázarı Kurtarıldı",
+  "text": "Varela'nın sütunu Toledo'ya girdi. Alcázar'ın direnişi propaganda zaferine dönüştü.",
+  "options": [
+   {
+    "text": "Zaferi duyur (+5 moral, +20 SG)",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 5
+     },
+     {
+      "t": "pp",
+      "side": "NAC",
+      "v": 20
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biscay_blockade",
+  "date": "1936-09-20",
+  "side": "NAC",
+  "title": "Kantabri Ablukası",
+  "text": "Milliyetçi kruvazörler Kantabri kıyısını ablukaya aldı; Bilbao–Santander–Gijón deniz yolları artık Cumhuriyetçilere kapalı.",
+  "options": [
+   {
+    "text": "Abluka ilan et",
+    "effects": [
+     {
+      "t": "sea",
+      "region": "biscay",
+      "side": "NAC"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cape_spartel",
+  "date": "1936-09-29",
+  "side": "NAC",
+  "title": "Cape Spartel — Boğaz Açıldı",
+  "text": "Milliyetçi kruvazörler Cumhuriyet muhriplerini püskürttü. Afrika Ordusu'nun gemi konvoyları Boğaz'dan geçebilir.",
+  "options": [
+   {
+    "text": "Konvoyları başlat (+3 moral)",
+    "effects": [
+     {
+      "t": "sea",
+      "region": "strait",
+      "side": "NAC"
+     },
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "moscow_gold",
+  "date": "1936-10-25",
+  "side": "REP",
+  "title": "Moskova Altını",
+  "text": "İspanya'nın altın rezervi Sovyetler Birliği'ne gönderildi; karşılığında silah ve kredi sağlanacak.",
+  "options": [
+   {
+    "text": "Anlaşmayı onayla (+40 SG, +20 teçhizat) + uçak/topçu/zırh",
+    "effects": [
+     {
+      "t": "pp",
+      "side": "REP",
+      "v": 40
+     },
+     {
+      "t": "equipment",
+      "side": "REP",
+      "v": 20
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "art",
+      "v": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "madrid_move",
+  "date": "1936-11-06",
+  "side": "REP",
+  "title": "Madrid Tehlikede",
+  "text": "Franco'nun orduları Madrid kapılarında. Hükümet kararını vermeli.",
+  "options": [
+   {
+    "text": "Hükümeti Valensiya'ya taşı (başkent Valensiya, −4 moral)",
+    "effects": [
+     {
+      "t": "capital",
+      "side": "REP",
+      "city": "Valencia"
+     },
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": -4
+     }
+    ]
+   },
+   {
+    "text": "Madrid'de kal! (+6 moral)",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unification",
+  "date": "1937-04-19",
+  "side": "NAC",
+  "title": "Birleşme Kararnamesi",
+  "text": "Franco, Falanj ile Karlistleri tek partide birleştirdi.",
+  "options": [
+   {
+    "text": "Birleştir (+30 SG, −4 moral)",
+    "effects": [
+     {
+      "t": "pp",
+      "side": "NAC",
+      "v": 30
+     },
+     {
+      "t": "moral",
+      "side": "NAC",
+      "v": -4
+     }
+    ]
+   },
+   {
+    "text": "Ertele",
+    "effects": []
+   }
+  ]
+ },
+ {
+  "id": "guernica",
+  "date": "1937-04-26",
+  "side": "REP",
+  "title": "Guernica",
+  "text": "Bask kenti Guernica bombalandı; haber dünya basınında yankılandı.",
+  "options": [
+   {
+    "text": "Dünyaya duyur (+25 SG, −3 moral)",
+    "effects": [
+     {
+      "t": "pp",
+      "side": "REP",
+      "v": 25
+     },
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": -3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "may_days",
+  "date": "1937-05-03",
+  "side": "REP",
+  "title": "Barselona Mayıs Olayları",
+  "text": "Anarşistler ile Komünistler Barselona sokaklarında çatıştı.",
+  "options": [
+   {
+    "text": "Düzeni zorla sağla (+20 SG, −6 moral)",
+    "effects": [
+     {
+      "t": "pp",
+      "side": "REP",
+      "v": 20
+     },
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": -6
+     }
+    ]
+   },
+   {
+    "text": "Arabuluculuk yap (−10 SG, −3 moral)",
+    "effects": [
+     {
+      "t": "pp",
+      "side": "REP",
+      "v": -10
+     },
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": -3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "capital_bcn",
+  "date": "1937-10-31",
+  "side": "REP",
+  "title": "Hükümet Barselona'ya Taşındı",
+  "text": "Valensiya da güvenli değil; hükümet Barselona'ya geçti.",
+  "options": [
+   {
+    "text": "Tamam",
+    "effects": [
+     {
+      "t": "capital",
+      "side": "REP",
+      "city": "Barcelona"
+     }
+    ]
+   }
+  ],
+  "silent": true
+ },
+ {
+  "id": "ebro_prep",
+  "date": "1938-07-20",
+  "side": "REP",
+  "title": "Ebro Taarruzu Hazırlığı",
+  "text": "Cumhuriyet ordusu Ebro'yu geçmek için son hazırlıkları yapıyor.",
+  "options": [
+   {
+    "text": "Hazırlan (+30 teçhizat, +40 bin insan gücü) + uçak/topçu/zırh",
+    "effects": [
+     {
+      "t": "equipment",
+      "side": "REP",
+      "v": 30
+     },
+     {
+      "t": "manpower",
+      "side": "REP",
+      "v": 40
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "art",
+      "v": 10
+     },
+     {
+      "t": "eq",
+      "side": "REP",
+      "item": "tank",
+      "v": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "casado",
+  "date": "1939-03-05",
+  "side": "REP",
+  "title": "Casado Darbesi",
+  "text": "Madrid'de Albay Casado barış için hükümete karşı ayaklandı; moral çöküyor.",
+  "options": [
+   {
+    "text": "Devam",
+    "effects": [
+     {
+      "t": "moral",
+      "side": "REP",
+      "v": -12
+     }
+    ]
+   }
+  ]
+ }
+]

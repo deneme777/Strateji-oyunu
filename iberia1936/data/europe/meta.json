@@ -1,0 +1,555 @@
+{
+  "id": "europe",
+  "title": "Avrupa 1936",
+  "seed": 1936,
+  "cap_moves": 2,
+  "min_prov": 12,
+  "deploy": false,
+  "intro": "Ocak 1936: Avrupa barış döneminde. Sanayini kur, ordularını eğit ve tarafını seç:",
+  "side1_btn": "Müttefikler (Paris)",
+  "side2_btn": "Almanya (Berlin)",
+  "flags": [
+    "flag_fra",
+    "flag_ger"
+  ],
+  "side_tr": [
+    "-",
+    "Müttefik",
+    "Alman",
+    "Tarafsız",
+    "Dış"
+  ],
+  "war_name": "Avrupa 1936",
+  "end_text": "1 Ocak 1945",
+  "start_city": "Berlin",
+  "aggressor": "NAC",
+  "attack_date": "1939-09-01",
+  "declare_cost": 15,
+  "collapse": {
+    "REP": 0.5,
+    "NAC": 0.35
+  },
+  "manpower": {
+    "REP": 900,
+    "NAC": 1300
+  },
+  "eq_start": {
+    "REP": {
+      "tank": 16,
+      "art": 40,
+      "fighter": 24,
+      "cas": 8,
+      "bomber": 10
+    },
+    "NAC": {
+      "tank": 26,
+      "art": 44,
+      "fighter": 34,
+      "cas": 18,
+      "bomber": 22
+    }
+  },
+  "ai_tank_w": 0.16,
+  "neutral_colors": {
+    "ISL": [
+      0.58,
+      0.64,
+      0.7
+    ],
+    "IRL": [
+      0.3,
+      0.56,
+      0.34
+    ],
+    "GBR": [
+      0.76,
+      0.34,
+      0.38
+    ],
+    "NOR": [
+      0.58,
+      0.4,
+      0.32
+    ],
+    "SWE": [
+      0.3,
+      0.5,
+      0.74
+    ],
+    "FIN": [
+      0.76,
+      0.8,
+      0.88
+    ],
+    "EST": [
+      0.4,
+      0.56,
+      0.72
+    ],
+    "LAT": [
+      0.54,
+      0.28,
+      0.34
+    ],
+    "LIT": [
+      0.76,
+      0.66,
+      0.36
+    ],
+    "POL": [
+      0.78,
+      0.52,
+      0.58
+    ],
+    "GER": [
+      0.34,
+      0.36,
+      0.4
+    ],
+    "DEN": [
+      0.66,
+      0.52,
+      0.38
+    ],
+    "NED": [
+      0.8,
+      0.5,
+      0.26
+    ],
+    "BEL": [
+      0.72,
+      0.62,
+      0.34
+    ],
+    "LUX": [
+      0.56,
+      0.54,
+      0.66
+    ],
+    "FRA": [
+      0.26,
+      0.46,
+      0.78
+    ],
+    "SUI": [
+      0.74,
+      0.28,
+      0.28
+    ],
+    "AUT": [
+      0.78,
+      0.72,
+      0.62
+    ],
+    "CZE": [
+      0.34,
+      0.64,
+      0.66
+    ],
+    "HUN": [
+      0.76,
+      0.46,
+      0.24
+    ],
+    "ROU": [
+      0.8,
+      0.72,
+      0.34
+    ],
+    "YUG": [
+      0.36,
+      0.42,
+      0.64
+    ],
+    "BUL": [
+      0.42,
+      0.58,
+      0.34
+    ],
+    "GRE": [
+      0.42,
+      0.62,
+      0.8
+    ],
+    "ALB": [
+      0.56,
+      0.28,
+      0.4
+    ],
+    "ITA": [
+      0.36,
+      0.56,
+      0.3
+    ],
+    "SPA": [
+      0.8,
+      0.64,
+      0.36
+    ],
+    "POR": [
+      0.34,
+      0.52,
+      0.42
+    ],
+    "SOV": [
+      0.58,
+      0.16,
+      0.16
+    ],
+    "TUR": [
+      0.56,
+      0.64,
+      0.48
+    ],
+    "SYR": [
+      0.36,
+      0.5,
+      0.72
+    ],
+    "PAL": [
+      0.76,
+      0.46,
+      0.48
+    ],
+    "JOR": [
+      0.72,
+      0.48,
+      0.44
+    ],
+    "IRQ": [
+      0.68,
+      0.48,
+      0.36
+    ],
+    "PER": [
+      0.42,
+      0.58,
+      0.48
+    ],
+    "SAU": [
+      0.66,
+      0.72,
+      0.54
+    ],
+    "YEM": [
+      0.64,
+      0.44,
+      0.36
+    ],
+    "OMA": [
+      0.56,
+      0.52,
+      0.44
+    ],
+    "EGY": [
+      0.74,
+      0.66,
+      0.46
+    ],
+    "LBY": [
+      0.48,
+      0.6,
+      0.38
+    ],
+    "TUN": [
+      0.34,
+      0.52,
+      0.76
+    ],
+    "ALG": [
+      0.3,
+      0.48,
+      0.74
+    ],
+    "MOR": [
+      0.74,
+      0.64,
+      0.36
+    ],
+    "AFG": [
+      0.48,
+      0.56,
+      0.52
+    ],
+    "AFR": [
+      0.32,
+      0.48,
+      0.72
+    ]
+  },
+  "neutrals": [
+    {
+      "tag": "BEL",
+      "name": "Belçika",
+      "ally": "REP",
+      "army_name": "Belçika Ordusu",
+      "units": [
+        {
+          "city": "Brüksel",
+          "tpl": "bel_inf",
+          "n": 18
+        }
+      ],
+      "desc": "Tarafsız. Liège/Namur kaleleri ve Albert Kanalı hattı. Saldırıya uğrarsa Müttefiklere katılır; o zamana kadar Fransız/İngiliz birlikleri giremez."
+    },
+    {
+      "tag": "NED",
+      "name": "Hollanda",
+      "ally": "REP",
+      "army_name": "Hollanda Ordusu",
+      "units": [
+        {
+          "city": "Amsterdam",
+          "tpl": "ned_inf",
+          "n": 13
+        }
+      ],
+      "desc": "Tarafsız. Liège/Namur kaleleri ve Albert Kanalı hattı. Saldırıya uğrarsa Müttefiklere katılır; o zamana kadar Fransız/İngiliz birlikleri giremez."
+    },
+    {
+      "tag": "LUX",
+      "name": "Lüksemburg",
+      "ally": "REP",
+      "army_name": "Lüksemburg Ordusu",
+      "units": [
+        {
+          "city": "Lüksemburg",
+          "tpl": "bel_inf",
+          "n": 2
+        }
+      ],
+      "desc": "Tarafsız. Liège/Namur kaleleri ve Albert Kanalı hattı. Saldırıya uğrarsa Müttefiklere katılır; o zamana kadar Fransız/İngiliz birlikleri giremez."
+    },
+    {
+      "tag": "DEN",
+      "name": "Danimarka",
+      "ally": "REP",
+      "army_name": "Danimarka Ordusu",
+      "units": [
+        {
+          "city": "Kopenhag",
+          "tpl": "ned_inf",
+          "n": 4
+        }
+      ],
+      "desc": "Tarafsız. Liège/Namur kaleleri ve Albert Kanalı hattı. Saldırıya uğrarsa Müttefiklere katılır; o zamana kadar Fransız/İngiliz birlikleri giremez."
+    }
+  ],
+  "decisions": [],
+  "help_extra": "",
+  "capitulation": {
+    "REP": 0.42,
+    "NAC": 0.5
+  },
+  "countries": [
+    [
+      "İrlanda",
+      277,
+      1520
+    ],
+    [
+      "Britanya",
+      609,
+      1555
+    ],
+    [
+      "Norveç",
+      1144,
+      920
+    ],
+    [
+      "İsveç",
+      1450,
+      841
+    ],
+    [
+      "Finlandiya",
+      2011,
+      761
+    ],
+    [
+      "Estonya",
+      2000,
+      1090
+    ],
+    [
+      "Letonya",
+      1960,
+      1234
+    ],
+    [
+      "Litvanya",
+      1909,
+      1345
+    ],
+    [
+      "Polonya",
+      1705,
+      1591
+    ],
+    [
+      "Almanya",
+      1195,
+      1661
+    ],
+    [
+      "Danimarka",
+      1144,
+      1301
+    ],
+    [
+      "Hollanda",
+      971,
+      1577
+    ],
+    [
+      "Belçika",
+      920,
+      1682
+    ],
+    [
+      "Fransa",
+      812,
+      1936
+    ],
+    [
+      "İsviçre",
+      1093,
+      1950
+    ],
+    [
+      "Avusturya",
+      1399,
+      1909
+    ],
+    [
+      "Çekoslovakya",
+      1501,
+      1759
+    ],
+    [
+      "Macaristan",
+      1654,
+      1936
+    ],
+    [
+      "Romanya",
+      1960,
+      2004
+    ],
+    [
+      "Yugoslavya",
+      1654,
+      2136
+    ],
+    [
+      "Bulgaristan",
+      1960,
+      2220
+    ],
+    [
+      "Yunanistan",
+      1807,
+      2425
+    ],
+    [
+      "Arnavutluk",
+      1705,
+      2330
+    ],
+    [
+      "İtalya",
+      1297,
+      2201
+    ],
+    [
+      "İspanya",
+      481,
+      2393
+    ],
+    [
+      "Portekiz",
+      277,
+      2412
+    ],
+    [
+      "Sovyetler",
+      2724,
+      1301
+    ],
+    [
+      "Türkiye",
+      2367,
+      2456
+    ],
+    [
+      "Suriye",
+      2622,
+      2704
+    ],
+    [
+      "Filistin",
+      2464,
+      2914
+    ],
+    [
+      "Ürdün",
+      2571,
+      2944
+    ],
+    [
+      "Irak",
+      2928,
+      2825
+    ],
+    [
+      "İran",
+      3438,
+      2884
+    ],
+    [
+      "Suudi Arabistan",
+      2979,
+      3409
+    ],
+    [
+      "Yemen",
+      2979,
+      3834
+    ],
+    [
+      "Umman",
+      3591,
+      3523
+    ],
+    [
+      "Mısır",
+      2164,
+      3237
+    ],
+    [
+      "Libya",
+      1552,
+      3179
+    ],
+    [
+      "Fransız Afrikası",
+      838,
+      3003
+    ],
+    [
+      "Afganistan",
+      3872,
+      2825
+    ],
+    [
+      "Lüksemburg",
+      996,
+      1745
+    ]
+  ],
+  "ai_train_cap": {
+    "REP": 10,
+    "NAC": 10
+  }
+}
